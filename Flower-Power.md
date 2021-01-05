@@ -38,6 +38,7 @@ https://docs.google.com/document/d/1eSJwW6OLRmrHpKdurMdM97w30baIAsbezhOkjO6uwsE
 Na het maken van het C4 model en het ERD is er een analyse document opgesteld. Met behulp van deze analyses wordt er meer inzicht geven in het project. In dit document zijn de volgende componenten geanalyseerd:
 - Research platform
 - Field application
-- De drone\
+- De drone
+
 De analyses met daarbij de bevindingen zijn te vinden in het document op Google Drive:\
 https://docs.google.com/document/d/1RHH_plojHvl3ATZJsB8HeHkqnroTYfKgVUQsQhQPsUw
