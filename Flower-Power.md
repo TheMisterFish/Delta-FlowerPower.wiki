@@ -7,7 +7,7 @@ De context van het project valt binnen landbouw en big data. De afgelopen 50 jaa
 ## Onderzoeksdocument
 Voor het project is de volgende hoofdvraag opgesteld: 
 
-Hoe kan het aantal wilde bloemen per soort in een gebied geteld worden met behulp van drones en AI?
+*Hoe kan het aantal wilde bloemen per soort in een gebied geteld worden met behulp van drones en AI?*
 
 Hierbij behoren de volgende deelvragen:
 - Wat bestaat er al?
