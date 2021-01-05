@@ -42,3 +42,15 @@ Na het maken van het C4 model en het ERD is er een analyse document opgesteld. M
 
 De analyses met daarbij de bevindingen zijn te vinden in het document op Google Drive:\
 https://docs.google.com/document/d/1RHH_plojHvl3ATZJsB8HeHkqnroTYfKgVUQsQhQPsUw
+
+## Drone onderzoek
+Aansluitend op het analyse document is er een onderzoek gedaan naar de drone. In dit document wordt de volgende hoofdvraag beantwoord:
+
+*Hoe kunnen we de drone het beste inzetten voor het Flower Power project?*
+
+Hierbij zijn de volgende deelvragen opgesteld:
+- Hoe moet de drone geprogrammeerd worden?
+- Hoe wordt er omgegaan met de video feed of foto’s die de drone maakt?
+- Hoe wordt een afstand berekend in een afbeelding?
+- Hoe worden nieuwe GPS locatie berekend in een afbeelding?
+- Hoe wordt het drone systeem getest?
