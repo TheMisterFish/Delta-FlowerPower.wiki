@@ -1,1 +1,0 @@
-welkom op de home page
