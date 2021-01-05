@@ -1,4 +1,3 @@
-# Flower Power
 Welkom op de Git wiki van het project Flower Power. Op deze git repository staat de source code van het project. Verder staan er in deze wiki verwijzingen naar onderzoeken die op Google Drive staan. Deze kunt u bekijken met behulp van de link die erbij staat.
 ## Projectbeschrijving
 Voor het project Flower Power is het de bedoeling om een systeem te realiseren wat wilden bloemen op een veld kan detecteren en herkennen. Het doel hiervan is om te controleren of de groei van de wilde bloemen in Nederland positief is.
