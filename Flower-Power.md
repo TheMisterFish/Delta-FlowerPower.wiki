@@ -20,8 +20,9 @@ Het gehele document met daarbij de bevindingen zijn te vinden op Google Drive:\
 https://docs.google.com/document/d/19REpsjzi0MuGjGYZqE1obHbBgceUDmatX4TWKRYIMp4
 
 ## AI detectie vergelijking
-Op basis van het onderzoeksdocument zijn er twee AI object detectie modellen getest. Deze twee modellen zijn het YOLO-V5 model en het Faster R-CNN model. Links is een afbeelding die gedetecteerd is door Faster R-CNN te zien en rechts door YOLO-V5.\
+Op basis van het onderzoeksdocument zijn er twee AI object detectie modellen getest. Deze twee modellen zijn het YOLO-V5 model en het Faster R-CNN model. Hieronder staan twee afbeeldingen die gedetecteerd zijn met behulp van AI object detectie modellen. Links is Faster R-CNN gebruikt en rechts YOLO-V5.\
 ![bloemen_detectie_fasterrcnn](uploads/4006e693647a3bf7feb29ac8796f4fcb/bloemen_detectie_fasterrcnn.png)
 ![bloemen_detectie_yolov5](uploads/34288a10f19e85fece5cdf918a5fb0cd/bloemen_detectie_yolov5.png)\
+Op de afbeeldingen staat bij elk vierkant een getal. Dit getal is de *confidence score* van het AI detectie model. Dit is een waarde tussen 0 en 1. Waarbij 0 onzeker is en 1 zeker.
 Verdere resultaten zijn te vinden in het document op Google Drive:\
 https://docs.google.com/document/d/1YVkmEUrh8t8Lt8iw2zA4nqpMiIbE_Pdl_nhj9UJ_0wo
