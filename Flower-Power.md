@@ -16,5 +16,5 @@ Hierbij behoren de volgende deelvragen:
 - Hoe kunnen we het beste de data opslaan?
 - Hoe trainen we een AI?
 
-Het gehele document met daarbij de bevindingen zijn te vinden op Google Drive:
+Het gehele document met daarbij de bevindingen zijn te vinden op Google Drive:  
 https://docs.google.com/document/d/19REpsjzi0MuGjGYZqE1obHbBgceUDmatX4TWKRYIMp4/edit#
