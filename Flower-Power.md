@@ -1,59 +1,62 @@
-Welkom op de Git wiki van het project Flower Power. Op deze git repository staat de source code van het project. Verder staan er in deze wiki verwijzingen naar onderzoeken die op Google Drive staan. Deze kunt u bekijken met behulp van de link die erbij staat.
-## Projectbeschrijving
-Voor het project Flower Power is het de bedoeling om een systeem te realiseren wat wilden bloemen op een veld kan detecteren en herkennen. Het doel hiervan is om te controleren of de groei van de wilde bloemen in Nederland positief is.
+Welcome to the Git wiki from the Flower Power project. In this git repository is the source code from the project. There are also references to research documents which are on Google Drive. You can read those documents with the provided link.
+
+## Project description
+For the Flower Power project there has to be a system which can detect and recognize wild flowers. With this system it will be possible to monitor the growth of wild flowers in the Netherlands. It will give insight in when a specific flower species is becoming extinct.
+
 ## Context
-De context van het project valt binnen landbouw en big data. De afgelopen 50 jaar wordt er steeds meer gebruik gemaakt van pesticiden, herbiciden en meststoffen. Deze veroorzaken serieuze schade aan de aarde. Dit heeft op grote schaal gevolgen voor de biodiversiteit. Een van de grote gevolgen is dat het aantal wilde bloemen sterk gedaald is, dit heeft vervolgens weer een impact op insecten en op dieren. Om deze reden is het van groot belang om bij te houden welke boomsoorten nog aanwezig zijn in het wild. Om dit bij te kunnen houden wordt er gebruik gemaakt van een AI-model dat de bloem dichtheid per soort in een gebied kan vertellen. Dit wordt gedaan met behulp van foto’s van het gebied die zijn gemaakt met een drone of een smartphone. Deze foto’s worden door de AI herkent en deze kan vervolgens vertellen hoeveel bloemen en welke bloemen er op de foto te zien zijn.
+The context of the project is in the agriculture and big data section. The past 50 years more and more pesticides, herbicides and fertilizers have been used. This causes serious damage to the earth. This also has a big effect on the biodiversity. One of the consequences is the reduction in the amount of wild flowers. This then has an impact on the insects and the animals. For this reason it is very important to keep track of which flower species are still present. To dot this there is going to be an AI-model which can tell the flower density per species in an area. This will be done with photos of the area which are made with a drone or a smartphone. Those photos will get recognized by the AI and the AI can tell how many flowers and which kind of flowers are present on the photo.
 
-## Onderzoeksdocument
-Voor het project is de volgende hoofdvraag opgesteld: 
+## Research document
+For the project the following main question has been formulated:
 
-*Hoe kan het aantal wilde bloemen per soort in een gebied geteld worden met behulp van drones en AI?*
+*How can the amount of wild flowers per species in an area be counted with the help of drones and AI?*
 
-Hierbij behoren de volgende deelvragen:
-- Wat bestaat er al?
-- Hoe kunnen het beste iets maken om bloemen te detecteren?
-- Hoe kunnen we AI gebruiken om bloemen te identificeren?
-- Hoe kunnen we het beste de data opslaan?
-- Hoe trainen we een AI?
+To answer the main question the following subquestions have been formulated:
+- What already exists?
+- What is the best way to make something which can detect flowers?
+- How can we use AI to detect flowers?
+- What is the best way to save data?
+- How do we train an AI?
 
-Het gehele document met daarbij de bevindingen zijn te vinden op Google Drive:\
+The whole document with the findings can be found on the Google Drive:\
 https://docs.google.com/document/d/19REpsjzi0MuGjGYZqE1obHbBgceUDmatX4TWKRYIMp4
 
-## AI detectie vergelijking
-Op basis van het onderzoeksdocument zijn er twee AI object detectie modellen getest. Deze twee modellen zijn het YOLO-V5 model en het Faster R-CNN model. Hieronder staan twee afbeeldingen die gedetecteerd zijn met behulp van AI object detectie modellen. Links is Faster R-CNN gebruikt en rechts YOLO-V5.\
+## AI detection comparison
+Based on the research document two AI object detection models have been tested. These two models are the Yolo-V5 model and the Faster R-CNN model. Below are two image which have been detected with the help of AI object detection models. Left is Faster R-CNN and right is Yolo-V5.\
 ![bloemen_detectie_fasterrcnn](uploads/4006e693647a3bf7feb29ac8796f4fcb/bloemen_detectie_fasterrcnn.png)
 ![bloemen_detectie_yolov5](uploads/34288a10f19e85fece5cdf918a5fb0cd/bloemen_detectie_yolov5.png)\
-Op de afbeeldingen staat bij elk vierkant een getal. Dit getal is de *confidence score* van het AI detectie model. Bij Faster R-CNN is dit een getal tussen 0 en 100. Bij YOLO-V5 is dit tussen 0 en 1. Hoe hoger het getal hoe zelfverzekerder het object detectie model is.\
-Verdere resultaten zijn te vinden in het document op Google Drive:\
+In the image there are a couple of numbers. There numbers indicate the *confidence score* of the AI object detection model. With Faster-RCNN the confidence score is between 0 and 100. With Yolo-V5 this is between 0 and 1. The higher the number the more confident the AI object detection model is.\
+More results can be found in the document on Google Drive:\
 https://docs.google.com/document/d/1YVkmEUrh8t8Lt8iw2zA4nqpMiIbE_Pdl_nhj9UJ_0wo
 
-## C4 model en ERD
-Om een globaal beeld van het systeem te schetsen zijn het C1 en C2 model gemaakt. Ook is er een ERD gemaakt zodat duidelijk te zien is welke data er wordt gebruikt in het project. Hieronder zijn het C1 en het C2 model te zien:\
+## C4 model and ERD
+To get a global picture of the system the C1 and C2 models have been made. To get insight in the data of the system an ERD has been made. Below are the C1 and C2 models:\
 ![c1model](uploads/e1e4e1b4cf889379ddd5b855d25e2284/c1model.png)\
 ![c2model](uploads/76fa75fa80b62e3800f3f00808ec0f0b/c2model.png)\
-De beschrijving van het C1 en C2 model en het ERD zijn te vinden op Google Drive:\
+The description of the C1 and C2 models and the ERD can be found on the Google Drive:\
 https://docs.google.com/document/d/1eSJwW6OLRmrHpKdurMdM97w30baIAsbezhOkjO6uwsE
 
-## Analyse document
-Na het maken van het C4 model en het ERD is er een analyse document opgesteld. Met behulp van deze analyses wordt er meer inzicht geven in het project. In dit document zijn de volgende componenten geanalyseerd:
+## Analysis document
+After making the C4 models and the ERD the analysis document was created. With the help of thi analysis there was more insight in the project. In this document the following components have been analysed:
+
 - Research platform
 - Field application
-- De drone
+- The drone
 
-De analyses met daarbij de bevindingen zijn te vinden in het document op Google Drive:\
+The analysis can be found in the document on Google Drive:\
 https://docs.google.com/document/d/1RHH_plojHvl3ATZJsB8HeHkqnroTYfKgVUQsQhQPsUw
 
-## Drone onderzoek
-Aansluitend op het analyse document is er een onderzoek gedaan naar de drone. In dit document wordt de volgende hoofdvraag beantwoord:
+## Drone research
+After the analysis document the drone has been researched. In this document the following main question has been answered:
 
-*Hoe kunnen we de drone het beste inzetten voor het Flower Power project?*
+*How can we best use the drone for the Flower Power project?*
 
-Hierbij zijn de volgende deelvragen opgesteld:
-- Hoe moet de drone geprogrammeerd worden?
-- Hoe wordt er omgegaan met de video feed of foto’s die de drone maakt?
-- Hoe wordt een afstand berekend in een afbeelding?
-- Hoe worden nieuwe GPS locatie berekend in een afbeelding?
-- Hoe wordt het drone systeem getest?
+These are the following subquestions:
+- How can the drone be programmed?
+- How can we deal with the video feed or pictures made by the drone?
+- How can we measure distance in an image?
+- How can new GPS coordinates be calculated in an image?
+- How can the drone system be tested?
 
-Het onderzoeksdocument is te vinden op Google Drive:\
+The drone research document can be found on Google Drive:\
 https://docs.google.com/document/d/1pBu-ZVqjOnzFFJHbiUs8gsVU5jCz92nighDKfFkmK-k
