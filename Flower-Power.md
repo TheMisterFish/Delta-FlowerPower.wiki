@@ -3,3 +3,13 @@ Welkom op de Git wiki van het project Flower Power. Op deze git repository staat
 Voor het project Flower Power is het de bedoeling om een systeem te realiseren wat wilden bloemen op een veld kan detecteren en herkennen. Het doel hiervan is om te controleren of de groei van de wilde bloemen in Nederland positief is.
 ## Context
 De context van het project valt binnen landbouw en big data. De afgelopen 50 jaar wordt er steeds meer gebruik gemaakt van pesticiden, herbiciden en meststoffen. Deze veroorzaken serieuze schade aan de aarde. Dit heeft op grote schaal gevolgen voor de biodiversiteit. Een van de grote gevolgen is dat het aantal wilde bloemen sterk gedaald is, dit heeft vervolgens weer een impact op insecten en op dieren. Om deze reden is het van groot belang om bij te houden welke boomsoorten nog aanwezig zijn in het wild. Om dit bij te kunnen houden wordt er gebruik gemaakt van een AI-model dat de bloem dichtheid per soort in een gebied kan vertellen. Dit wordt gedaan met behulp van foto’s van het gebied die zijn gemaakt met een drone of een smartphone. Deze foto’s worden door de AI herkent en deze kan vervolgens vertellen hoeveel bloemen en welke bloemen er op de foto te zien zijn.
+
+## Onderzoeksdocument
+Voor het project is de volgende hoofdvraag opgesteld: Hoe kan het aantal wilde bloemen per soort in een gebied geteld worden met behulp van drones en AI?
+Hierbij behoren de volgende deelvragen:
+- Wat bestaat er al?
+- Hoe kunnen het beste iets maken om bloemen te detecteren?
+- Hoe kunnen we AI gebruiken om bloemen te identificeren?
+- Hoe kunnen we het beste de data opslaan?
+- Hoe trainen we een AI?
+
