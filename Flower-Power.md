@@ -29,4 +29,5 @@ https://docs.google.com/document/d/1YVkmEUrh8t8Lt8iw2zA4nqpMiIbE_Pdl_nhj9UJ_0wo
 
 ## C4 model en ERD
 Om een globaal beeld van het systeem te schetsen zijn het C1 en C2 model gemaakt. Ook is er een ERD gemaakt zodat duidelijk te zien is welke data er wordt gebruikt in het project. Hieronder zijn het C1 en het C2 model te zien:/
-![c1model](uploads/e1e4e1b4cf889379ddd5b855d25e2284/c1model.png)![c2model](uploads/76fa75fa80b62e3800f3f00808ec0f0b/c2model.png)
+![c1model](uploads/e1e4e1b4cf889379ddd5b855d25e2284/c1model.png)/
+![c2model](uploads/76fa75fa80b62e3800f3f00808ec0f0b/c2model.png)
