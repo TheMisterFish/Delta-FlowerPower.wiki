@@ -54,3 +54,6 @@ Hierbij zijn de volgende deelvragen opgesteld:
 - Hoe wordt een afstand berekend in een afbeelding?
 - Hoe worden nieuwe GPS locatie berekend in een afbeelding?
 - Hoe wordt het drone systeem getest?
+
+Het onderzoeksdocument is te vinden op Google Drive:\
+https://docs.google.com/document/d/1pBu-ZVqjOnzFFJHbiUs8gsVU5jCz92nighDKfFkmK-k
