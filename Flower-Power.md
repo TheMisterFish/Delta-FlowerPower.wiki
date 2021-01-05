@@ -17,4 +17,8 @@ Hierbij behoren de volgende deelvragen:
 - Hoe trainen we een AI?
 
 Het gehele document met daarbij de bevindingen zijn te vinden op Google Drive:\
-https://docs.google.com/document/d/19REpsjzi0MuGjGYZqE1obHbBgceUDmatX4TWKRYIMp4/edit#
+https://docs.google.com/document/d/19REpsjzi0MuGjGYZqE1obHbBgceUDmatX4TWKRYIMp4
+
+## AI detectie vergelijking
+Op basis van het onderzoeksdocument zijn er twee AI object detectie modellen getest. Deze twee modellen zijn het YOLO-V5 model en het Faster R-CNN model. Links is een afbeelding die gedetecteerd is door YOLO-V5 te zien en rechts door Faster-RCNN.
+![bloemen_detectie_yolov5](uploads/34288a10f19e85fece5cdf918a5fb0cd/bloemen_detectie_yolov5.png)![bloemen_detectie_fasterrcnn](uploads/4006e693647a3bf7feb29ac8796f4fcb/bloemen_detectie_fasterrcnn.png)
