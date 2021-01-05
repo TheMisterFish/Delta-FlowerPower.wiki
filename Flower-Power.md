@@ -33,3 +33,11 @@ Om een globaal beeld van het systeem te schetsen zijn het C1 en C2 model gemaakt
 ![c2model](uploads/76fa75fa80b62e3800f3f00808ec0f0b/c2model.png)\
 De beschrijving van het C1 en C2 model en het ERD zijn te vinden op Google Drive:\
 https://docs.google.com/document/d/1eSJwW6OLRmrHpKdurMdM97w30baIAsbezhOkjO6uwsE
+
+## Analyse document
+Na het maken van het C4 model en het ERD is er een analyse document opgesteld. Met behulp van deze analyses wordt er meer inzicht geven in het project. In dit document zijn de volgende componenten geanalyseerd:
+- Research platform
+- Field application
+- De drone
+De analyses met daarbij de bevindingen zijn te vinden in het document op Google Drive:\
+https://docs.google.com/document/d/1RHH_plojHvl3ATZJsB8HeHkqnroTYfKgVUQsQhQPsUw
