@@ -26,3 +26,7 @@ Op basis van het onderzoeksdocument zijn er twee AI object detectie modellen get
 Op de afbeeldingen staat bij elk vierkant een getal. Dit getal is de *confidence score* van het AI detectie model. Bij Faster R-CNN is dit een getal tussen 0 en 100. Bij YOLO-V5 is dit tussen 0 en 1. Hoe hoger het getal hoe zelfverzekerder het object detectie model is.\
 Verdere resultaten zijn te vinden in het document op Google Drive:\
 https://docs.google.com/document/d/1YVkmEUrh8t8Lt8iw2zA4nqpMiIbE_Pdl_nhj9UJ_0wo
+
+## C4 model en ERD
+Om een globaal beeld van het systeem te schetsen zijn het C1 en C2 model gemaakt. Ook is er een ERD gemaakt zodat duidelijk te zien is welke data er wordt gebruikt in het project. Hieronder zijn het C1 en het C2 model te zien:/
+![c1model](uploads/e1e4e1b4cf889379ddd5b855d25e2284/c1model.png)![c2model](uploads/76fa75fa80b62e3800f3f00808ec0f0b/c2model.png)
