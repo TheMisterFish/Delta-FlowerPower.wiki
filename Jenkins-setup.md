@@ -6,12 +6,14 @@ In the Flower Power project, Jenkins is used to automate the building for the dr
 
 # Files
 
-The files used to set up Jenkins in a docker container can be found [here](wikipage). Here you see a table with each file and description for what it is used:
+The files used to set up Jenkins in a docker container can be found [here](https://git.fhict.nl/I382949/flowerpower/-/tree/master/documentation/jenkins). Here you see a table with each file and description for what it is used:
 
 | File | Description |
 | ------ | ------ |
-| cell | cell |
-| cell | cell |
+| Dockerfile | Dockerfile containing instructions to setup the Jenkins container |
+| gen_certs.sh | Bash script to generate self-assigned certificates |
+| get-docker.sh | Bash script to install Docker on linux |
+| plugin.txt | txt file with all plugins used in Flower Power Jenkins |
 
 # Jenkinsfile
 
@@ -27,11 +29,11 @@ The Jenkinsfile, which can be found in the root of the project, contains the ins
 
 # Installing Jenkins
 
-Installing Jenkins is done using Docker. Inside the [``documentation/jenkins``](wiki) folder you can find a Dockerfile. This dockerfile can be  build with the ``docker build .`` command. This will make the image with self assigned SSL certificates.
+Installing Jenkins is done using Docker. Inside the [``documentation/jenkins``](https://git.fhict.nl/I382949/flowerpower/-/tree/master/documentation/jenkins) folder you can find a Dockerfile. This dockerfile can be  build with the ``docker build .`` command. This will make the image with self assigned SSL certificates.
 
 The reason Jenkins needs a self assigned SSL certificate is because otherwhise we cannot receive a webhook message from gitlab.
 
-The dockerfile **should** install all the plugins needed to make Jenkins run smoothly. If this is not the case, the required plugins can be found in [''documentation/jenkins/plugins.txt''](wiki).
+The dockerfile **should** install all the plugins needed to make Jenkins run smoothly. If this is not the case, the required plugins can be found in [''documentation/jenkins/plugins.txt''](https://git.fhict.nl/I382949/flowerpower/-/blob/master/documentation/jenkins/plugins.txt).
 
 ### Installing android-sdk (linux)
 
