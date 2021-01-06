@@ -96,7 +96,7 @@ This can be done with the following command:
 
 This will install the correct version of the package, do this for each package you need. 
 
-**Permissions**
+##### Permissions
 
 The Jenkins user needs to get read and write rights on the sdk folder. This can be done usin the following commands:
 
