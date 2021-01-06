@@ -96,6 +96,16 @@ This can be done with the following command:
 
 This will install the correct version of the package, do this for each package you need. 
 
+**Permissions**
+
+The Jenkins user needs to get read and write rights on the sdk folder. This can be done usin the following commands:
+
+__Chance the group to jenkins__  
+```chown jenkins:jenkins android-sdk/```
+
+__Give the read write permissions for the group__  
+```chmod g=rw -R android-sdk/```
+
 ### Run Jenkins container
 
 To run the Jenkins container, run this command:
