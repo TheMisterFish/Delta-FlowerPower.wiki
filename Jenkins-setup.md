@@ -4,6 +4,8 @@ On this wiki page you will read about Jenkins and how to configure it and set it
 
 In the Flower Power project, Jenkins is used to automate the building for the drone application (apk) and the python backend and field application front-end (python and electron). Furthermore Jenkins is used to test the nestjs application and deploy everything (on the master branch) using docker compose.
 
+![image](uploads/c9e03985674357961183228024646fcc/image.png)
+
 # Files
 
 The files used to set up Jenkins in a docker container can be found [here](https://git.fhict.nl/I382949/flowerpower/-/tree/master/documentation/jenkins). Here you see a table with each file and description for what it is used:
