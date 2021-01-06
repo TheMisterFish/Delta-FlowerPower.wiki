@@ -31,7 +31,7 @@ Installing Jenkins is done using Docker. Inside the [``documentation/jenkins``](
 
 The reason Jenkins needs a self assigned SSL certificate is because otherwhise we cannot receive a webhook message from gitlab.
 
-## Installing android-sdk (linux)
+### Installing android-sdk (linux)
 
 To install android-sdk on linux, follow these instructions:
 
@@ -90,7 +90,7 @@ This can be done with the following command:
 
 This will install the correct version of the package, do this for each package you need. 
 
-## Run Jenkins container
+### Run Jenkins container
 
 To run the Jenkins container, run this command:
 
@@ -106,7 +106,7 @@ After running Jenkins in a container it does not always have access to the main 
 
 After installing Jenkins and having done the first login a bit of configuration is needed to make everything work.
 
-## Credentials 
+### Credentials 
 
 To add the gitlab credentials, go to `<jenkins url>/credentials/store/system/domain/_/`.
 
@@ -122,11 +122,11 @@ Press the `Add credentials` button agan and fill in the following for the api to
 
 > **!Important** If you can not find the kind 'Gitlab API Token', make sure you have correctly installed all the needed plugins.
 
-## Configuration
+### Configuration
 
 To configurate the default jenkins configuration go to `<jenkins url>/configure`. 
 
-### Global properties
+##### Global properties
 
 The Global properties should contain the following items:
 
@@ -140,7 +140,7 @@ The Global properties should contain the following items:
 | GIT_LFS_SKIP_SMUDGE | 1 |
 | WEBHOOK_URL | Discord webhook url (for discord announcements) |
 
-### Gitlab
+##### Gitlab
 
 Under the Gitlab header create a new connection with the following values:  
 
@@ -150,28 +150,36 @@ Under the Gitlab header create a new connection with the following values:
 | Gitlab host URL | https://git.fhict.nl/ |
 | Credentials | API Token credentials |
 
-### Android
+##### Android
 
 Under the Android header add the SDK root as following:
 ```Android SDK root: /var/sdk```
 
-## Job set-up
+### Job set-up
 
 To create a new job press the `New item` button and select a `multibranch pipeline`. After this setup the following config:
 
-### General
+##### General
 ![image](uploads/493a8755ad6a355b8fe9fc435232222a/image.png)
 
-### Branch source
+##### Branch source
 ![image](uploads/d81c2ecc94f8af6c0619bb2fb4e29af0/image.png)
 
-### Build Configuration
+##### Build Configuration
 ![image](uploads/b6ff014e6119e3fbf8822afab830dfcb/image.png)
 
-### Scan Multibranch Pipeline Triggers
+##### Scan Multibranch Pipeline Triggers
 ![image](uploads/06490f91d74e69e727f0deee51c76d1d/image.png)
 
-### Orphaned Item Strategy
+##### Orphaned Item Strategy
 ![image](uploads/6edd5b77f69c55b1ae678c5481786732/image.png)
 
 > No other configuration is needed for a job.
+
+# Gitlab configuration
+
+Go to the project in gitlab and go to settings/webhooks. In here you want to make a new webhook with the following options:
+![image](uploads/1ffd546051d7438214cb1868f62ca654/image.png)
+
+> Note you need to generate a own webhook token and change the Jenkins url to your own Jenkins url.
+
