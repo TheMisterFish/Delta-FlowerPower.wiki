@@ -1,4 +1,4 @@
-# Jenkins setup
+# Flower Power Jenkins
 
 On this wiki page you will read about Jenkins and how to configure it and set it up for the Flower Power project.
 
@@ -24,3 +24,5 @@ The Jenkinsfile, which can be found in the root of the project, contains the ins
 * Zip and copy files to nestjs public folder
 * NestJS API Tests
 * Deploy (only on master)
+
+# Jenkins setup
