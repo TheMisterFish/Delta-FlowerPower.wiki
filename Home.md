@@ -1,6 +1,6 @@
 # Flower Power
 
-Welcome to the Git wiki from the Flower Power project. In this git repository is the source code from the project. There are also references to research documents which are on Google Drive. You can read those documents with the provided link.
+Welcome to the Git wiki from the Flower Power project. In this git repository is the source code from the project. There are also references to research documents which are on Google Drive. You can read those documents with the provided link. Using the table of contents below it is possible to navigate to the different sections of the wiki.
 
 [[_TOC_]]
 
