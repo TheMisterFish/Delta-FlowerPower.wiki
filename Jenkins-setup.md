@@ -154,3 +154,24 @@ Under the Gitlab header create a new connection with the following values:
 
 Under the Android header add the SDK root as following:
 ```Android SDK root: /var/sdk```
+
+## Job set-up
+
+To create a new job press the `New item` button and select a `multibranch pipeline`. After this setup the following config:
+
+### General
+![image](uploads/493a8755ad6a355b8fe9fc435232222a/image.png)
+
+### Branch source
+![image](uploads/d81c2ecc94f8af6c0619bb2fb4e29af0/image.png)
+
+### Build Configuration
+![image](uploads/b6ff014e6119e3fbf8822afab830dfcb/image.png)
+
+### Scan Multibranch Pipeline Triggers
+![image](uploads/06490f91d74e69e727f0deee51c76d1d/image.png)
+
+### Orphaned Item Strategy
+![image](uploads/6edd5b77f69c55b1ae678c5481786732/image.png)
+
+> No other configuration is needed for a job.
