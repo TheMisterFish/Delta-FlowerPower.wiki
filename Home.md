@@ -78,3 +78,13 @@ After the frontend document was created and the research platform was researched
 
 The field application document can be found on Google Drive:\
 https://docs.google.com/document/d/1aMEYpZ7nrpge8rgR7V3Ip8YDP24id1scQ9oli90lwuY
+
+## Docker & CI/CD
+The Flower Power project is using Docker and CI/CD to create a steady workflow. With the help of docker everything can be deployed instantly and on any system. Thanks to CI/CD the changes to GitLab get tested and deployed automatically.\
+The setup of this can be found on Google Drive:\
+https://docs.google.com/document/d/1xQOoRWDBGy3X6q4E4_7fjLrQmLUYu1GwI6I_9BplWsw
+
+## Project management
+Finally to manage the project there is the Project management document. In this document the use of Git and Drive are explained.\
+The project management document can be found on Google Drive:\
+https://docs.google.com/document/d/1JkAtTbPRqSjWy9C8OKu_sgTefqc7mUfuSZlQjQOFBx8
