@@ -25,4 +25,102 @@ The Jenkinsfile, which can be found in the root of the project, contains the ins
 * NestJS API Tests
 * Deploy (only on master)
 
-# Jenkins setup
+# Installing Jenkins
+
+Installing Jenkins is done using Docker. Inside the [``documentation/jenkins``](wiki) folder you can find a Dockerfile. This dockerfile can be  build with the ``docker build .`` command. This will make the image with self assigned SSL certificates.
+
+The reason Jenkins needs a self assigned SSL certificate is because otherwhise we cannot receive a webhook message from gitlab.
+
+## Installing android-sdk (linux)
+
+To install android-sdk on linux, follow these instructions:
+
+```
+# Install latest JDK
+sudo apt install default-jdk
+
+# install unzip if not installed yet
+sudo apt install unzip
+
+# get latest sdk tools - link will change. go to https://developer.android.com/studio/#downloads to get the latest one
+cd ~
+wget https://dl.google.com/android/repository/sdk-tools-linux-4333796.zip
+
+# unpack archive
+unzip sdk-tools-linux-4333796.zip
+
+rm sdk-tools-linux-4333796.zip
+
+mkdir android-sdk
+mv tools android-sdk/tools
+```
+
+To make the ``sdkmanager`` command accacible as a root user run the following commands:
+
+```
+# Export the Android SDK path 
+export ANDROID_HOME=$HOME/android-sdk
+export PATH=$PATH:$ANDROID_HOME/tools/bin
+export PATH=$PATH:$ANDROID_HOME/platform-tools
+
+# Fixes sdkmanager error with java versions higher than java 8
+export JAVA_OPTS='-XX:+IgnoreUnrecognizedVMOptions --add-modules java.se.ee'
+```
+To test the sdkmanager run the following command:
+
+```
+sdkmanager --list
+```
+
+After making sure android-sdk is installed correctly and the sdkmanager command can be used, install the following packages:
+
+```
+ build-tools;28.0.3   | 28.0.3       | Android SDK Build-Tools 28.0.3  | build-tools/28.0.3/
+  cmake;3.10.2.4988404 | 3.10.2       | CMake 3.10.2.4988404            | cmake/3.10.2.4988404/
+  ndk;22.0.7026061     | 22.0.7026061 | NDK (Side by side) 22.0.7026061 | ndk/22.0.7026061/
+  patcher;v4           | 1            | SDK Patch Applier v4            | patcher/v4/
+  platform-tools       | 30.0.5       | Android SDK Platform-Tools      | platform-tools/
+  platforms;android-28 | 6            | Android SDK Platform 28         | platforms/android-28/
+  tools 
+```
+
+This can be done with the following command:
+
+```sdkmanager "cmake;3.10.2.4988404"```
+
+This will install the correct version of the package, do this for each package you need. 
+
+## Run Jenkins container
+
+To run the Jenkins container, run this command:
+
+```docker run --name my_jenkins_ssl -d -p 443:4430 -v jenkins_home:/var/jenkins_home -v /var/run/docker.sock:/var/run/docker.sock -v /home/android-sdk:/sdk:rw myjenkins_ssl```
+
+> **!Important** Make sure the volumes are correct and that the android-sdk is installed in the ``/home/android-sdk`` folder.
+
+## Give Jenkins permissions
+
+After running Jenkins in a container it does not always have access to the main Docker container. Jenkins need this to spin the field-app build container for python. It is also needed in the deploy instructions for the master branch.
+
+# Jenkins configuration
+
+After installing Jenkins and having done the first login a bit of configuration is needed to make everything work.
+
+## Configuration
+
+To configurate the default jenkins configuration go to <jenkins url>/configure. 
+
+### Global properties
+
+The Global properties should contain the following items:
+
+| Variable | Value |
+| ------ | ------ |
+| ANDROID_SDK_ROOT | cell |
+| DJI_key | cell |
+| DJI_key | cell |
+| DJI_key | cell |
+| DJI_key | cell |
+### Gitlab
+
+### 
