@@ -189,3 +189,10 @@ Go to the project in gitlab and go to settings/webhooks. In here you want to mak
 
 > Note you need to generate a own webhook token and change the Jenkins url to your own Jenkins url.
 
+# Discord config
+
+To get build anouncements the project makes use of the discord plugin. To configure this in Discord you'll need admin rights on your channel.
+
+If you have these you can simply right click on the channel, go to `` channel settings > intergrations > Webhooks ``. Here you can create a new webhook.
+
+Copy the Webhook-link and paste it in the Jenkins Global properties under "WEBHOOK_URL".
