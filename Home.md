@@ -4,14 +4,6 @@ Welcome to the Git wiki from the Flower Power project. In this git repository is
 
 ## Table of contents
 [[_TOC_]]
-## Project description
-## Context
-## Research document
-## AI detection comparison
-## C4 model and ERD
-## Analysis document
-## Drone research
-
 
 ## Project description
 For the Flower Power project there has to be a system which can detect and recognize wild flowers. With this system it will be possible to monitor the growth of wild flowers in the Netherlands. It will give insight in when a specific flower species is becoming extinct.
