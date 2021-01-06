@@ -106,9 +106,25 @@ After running Jenkins in a container it does not always have access to the main 
 
 After installing Jenkins and having done the first login a bit of configuration is needed to make everything work.
 
+## Credentials 
+
+To add the gitlab credentials, go to `<jenkins url>/credentials/store/system/domain/_/`.
+
+In here we will ad two new credentials, these are the API token credential and User/Password credential.
+
+Press the `Add credentials` button and fill in the following for a user/password login:
+
+![image](uploads/fb84348ac76f5a958dfff1af6d971785/image.png)
+
+Press the `Add credentials` button agan and fill in the following for the api token login:
+
+![image](uploads/4e3f1cf5bbc54992bfa5a049f2d12de2/image.png)
+
+> **!Important** If you can not find the kind 'Gitlab API Token', make sure you have correctly installed all the needed plugins.
+
 ## Configuration
 
-To configurate the default jenkins configuration go to <jenkins url>/configure. 
+To configurate the default jenkins configuration go to `<jenkins url>/configure`. 
 
 ### Global properties
 
@@ -116,11 +132,25 @@ The Global properties should contain the following items:
 
 | Variable | Value |
 | ------ | ------ |
-| ANDROID_SDK_ROOT | cell |
-| DJI_key | cell |
-| DJI_key | cell |
-| DJI_key | cell |
-| DJI_key | cell |
+| ANDROID_SDK_ROOT | /var/sdk |
+| DJI_key | Personal DJI key (from DJI) |
+| FLOWERPOWER_INITIAL_PASSWORD | some password |
+| FLOWERPOWER_MONGO_PASSWORD | some password |
+| FLOWERPOWER_MONGO_USERNAME | fp_admin |
+| GIT_LFS_SKIP_SMUDGE | 1 |
+| WEBHOOK_URL | Discord webhook url (for discord announcements) |
+
 ### Gitlab
 
-### 
+Under the Gitlab header create a new connection with the following values:  
+
+| Variable | Value |
+| ------ | ------ |
+| Connection name | FHICT_GIT |
+| Gitlab host URL | https://git.fhict.nl/ |
+| Credentials | API Token credentials |
+
+### Android
+
+Under the Android header add the SDK root as following:
+```Android SDK root: /var/sdk```
