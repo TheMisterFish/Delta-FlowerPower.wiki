@@ -31,6 +31,8 @@ Installing Jenkins is done using Docker. Inside the [``documentation/jenkins``](
 
 The reason Jenkins needs a self assigned SSL certificate is because otherwhise we cannot receive a webhook message from gitlab.
 
+The dockerfile **should** install all the plugins needed to make Jenkins run smoothly. If this is not the case, the required plugins can be found in [''documentation/jenkins/plugins.txt''](wiki).
+
 ### Installing android-sdk (linux)
 
 To install android-sdk on linux, follow these instructions:
