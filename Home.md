@@ -64,3 +64,9 @@ These are the following subquestions:
 
 The drone research document can be found on Google Drive:\
 https://docs.google.com/document/d/1pBu-ZVqjOnzFFJHbiUs8gsVU5jCz92nighDKfFkmK-k
+
+## Frontend document
+Once the structure of the project was finished the frontend was going to be analysed. This was done with the help of the frontend document. In this document a style guide was created. Along with wireframes and prototypes to better visualize the final product.
+
+The frontend document can be found on Google Drive:\
+https://docs.google.com/document/d/1qn7TAXGnAOwF8CPEYEIXs8IVy8lvws6R4g8G1nl1aWU
