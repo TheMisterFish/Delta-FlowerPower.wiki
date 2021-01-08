@@ -31,6 +31,9 @@ if (process.env.WEBPACK_DEV_SERVER_URL) {
 As you can see Electron will switch the window url based on the environment. During development Vue will be served and electron can load in the url (for example http://localhost:8080). During production Vue has created a static dist folder which is optimized. As you can see in the else statement Electron will use the index.html from the dist folder to serve the content.
 
 ## The application
+The field application is used to work on the researches and perform object detection. The opening screen looks like this:
+
+![image](uploads/83bcde0a367ad9ccec8e6574780ad061/image.png)
 
 ### Drone research
 
