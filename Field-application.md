@@ -35,7 +35,9 @@ The field application is used to work on the researches and perform object detec
 
 ![Field_app](uploads/4195300a982a6804a7c7146402451318/Field_app.png)
 
+In the application you can see that there are two options. The first option is to work on the research with the drone. Choosing this you will be guided through setting up the drone to take photos of the area you want to research. The second option is to work on the research using images which are already present on your computer (or SD card).
 ### Drone research
+As stated before the drone research flow guides you through setting up the drone.
 
 ### SD card research
 
