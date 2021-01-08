@@ -33,7 +33,7 @@ As you can see Electron will switch the window url based on the environment. Dur
 ## The application
 The field application is used to work on the researches and perform object detection. The opening screen looks like this:
 
-![image](uploads/83bcde0a367ad9ccec8e6574780ad061/image.png)
+![Field_app](uploads/4195300a982a6804a7c7146402451318/Field_app.png)
 
 ### Drone research
 
