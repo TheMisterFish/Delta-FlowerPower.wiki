@@ -14,7 +14,21 @@ As you can see in the diagram below Electron consists of windows and a main / br
 ![electron](uploads/608870323cfb0146a03961caeb3f2a17/electron.png)
 
 ## Vue
-The research platform uses Vue. To make the field application integrate more with the project it was also developed in Vue.
+The research platform uses Vue. To make the field application integrate more with the project it was also developed in Vue. Vue is a javascript framework to create frontend applications. The workflow with Vue and Electron looks like this:
+
+```javascript
+if (process.env.WEBPACK_DEV_SERVER_URL) {
+        // Load the url of the dev server if in development mode
+        await win.loadURL(process.env.WEBPACK_DEV_SERVER_URL)
+        if (!process.env.IS_TEST) win.webContents.openDevTools()
+    } else {
+        createProtocol('app')
+        // Load the index.html when not in development
+        win.loadURL('app://./index.html')
+    }
+```
+
+As you can see Electron will switch the window url based on the environment. During development Vue will be served and electron can load in the url (for example http://localhost:8080). During production Vue has created a static dist folder which is optimized. As you can see in the else statement Electron will use the index.html from the dist folder to serve the content.
 
 ## The application
 
