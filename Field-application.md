@@ -36,8 +36,19 @@ The field application is used to work on the researches and perform object detec
 ![Field_app](uploads/4195300a982a6804a7c7146402451318/Field_app.png)
 
 In the application you can see that there are two options. The first option is to work on the research with the drone. Choosing this you will be guided through setting up the drone to take photos of the area you want to research. The second option is to work on the research using images which are already present on your computer (or SD card).
+
 ### Drone research
 As stated before the drone research flow guides you through setting up the drone.
+
+![drone_research](uploads/2c7e19070e1b7f9cb1faac6e810a46f4/drone_research.png)
+
+As you can see in the screenshot above there are three types of settings:
+
+- Flight settings
+- Camera settings
+- Other settings
+
+The flight settings determine the height that the drone will fly at. The camera settings determine the images that the drone will take. The other settings include the possibility to make use of FTP. Choosing this option the drone will send the images which it took to your computer using FTP. Leave this blank and the images will be saved on the SD card. Which you can insert into your computer after the drone is finished.
 
 ### SD card research
 
