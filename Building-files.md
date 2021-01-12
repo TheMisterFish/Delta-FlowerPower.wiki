@@ -30,7 +30,9 @@ Building the api.exe is a bit harder then building other files. The reason is th
 
 | Step nr. | Step name | Description |
 | ------ | ------ | ------ |
-| 1 | Remove existing key file | Removes the ``keys.xml`` if found in ``droneapp/app/src/main/res/values/keys.xml`` |
+| 1 |  | |
+| 1 |  | |
+| 1 |  | |
 ## Field application setup
 
 ## Copy files
