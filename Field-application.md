@@ -53,10 +53,13 @@ The flight settings determine the height that the drone will fly at. The camera 
 After setting all the different options a check settings view is showed. Here you can control all the settings one last time and calculate the waypoints the drone will fly. This looks as following:
 
 <p float="left">
-  <img src="./uploads/9485210901fb96a37fd59a0c14dba8de/image.png" width="200" />
-  <img src="https://git.fhict.nl/I382949/flowerpower/-/wikis/uploads/9485210901fb96a37fd59a0c14dba8de/image.png" width="200" /> 
+  <img src="./uploads/9485210901fb96a37fd59a0c14dba8de/image.png" width="48%" />
+  <img src="./uploads/93d36fdbc2ed6da060466977129df044/image.png" width="48%" /> 
 </p>
 
+After checking all the settings the drone flow can be started by pressing the `start` button. This will bring you to a new page with a log box and a few control buttons to control the drone. This looks as following:
+
+![image](uploads/045b30fcd35359b17102464d13e89414/image.png)
 
 ### SD card research
 The SD card research is used when the images are already taken. In this flow you start with selecting the folder where the images are in. They then get copied into the field application. After selecting the research you configure the detection settings. After this the detection process starts.
