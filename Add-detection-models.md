@@ -1,1 +1,3 @@
-This wiki page explains how to add new detection models
+On this wiki page you can read how you can add new detection models to the Flower Power project.
+
+[[_TOC_]]
