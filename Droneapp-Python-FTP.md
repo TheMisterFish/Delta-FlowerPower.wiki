@@ -170,10 +170,156 @@ The readFileToBytes function is used in the ``openFile`` function. It's only pur
 
 ### FTP Receiver
 
+The FTP receiver is a function who listens to FTP based messages. The full function looks as follow:
+
+```python
+    def ftp_decoder(self, msg):
+        payload = msg.payload
+        # text = ""
+        if payload[3] == 128:
+            real_payload = bytearray(len(payload)-12)
+            list_payload = []
+
+            offset_list = [payload[8],payload[9], payload[10], payload[11]]
+            offset_bytes = bytes(offset_list)
+            myOffset = int.from_bytes(offset_bytes, "big")
+
+            read_size = payload[4]
+
+            counter = 0
+            if(self.getting_download):
+                for i in range(12, (read_size+12)):
+                    real_payload[counter] = payload[i]
+                    list_payload.append(payload[i])
+                    counter = counter + 1
+            else:
+                for i in range(12, len(payload)):
+                    real_payload[counter] = payload[i]
+                    list_payload.append(payload[i])
+                    counter = counter + 1
+
+            if self.getting_fileList:
+                payload_string = real_payload.decode("utf-8")
+                items = payload_string.split("\\0F")
+                for item in items:
+                    splited_item = item.split("\\t")
+                    if(len(splited_item) > 1) and (splited_item not in self.files):
+                        self.files.append(splited_item)
+                    pass
+                self.getting_fileList = False
+            if self.getting_file:
+                payload_string = real_payload.decode("utf-8")
+                self.size = payload_string
+                self.size = re.search(r'\d+', self.size).group()
+                self.getting_file = False
+            if self.done_download == False and self.getting_download:
+                self.downloaded = myOffset
+                self.downloaded_array[myOffset] = list_payload
+        else:
+            self.client.sendSocketMessage("DRONERROR", "{'error':'Received a NAK message'}")
+```
+
+Each time a FTP function is called, a variable is changed so the FTP receiver knows which messages should be saved in what matter.
+
+
 ### Get files
+
+The getting files function in the FTP receiver looks like this:
+```python
+payload_string = real_payload.decode("utf-8")
+items = payload_string.split("\\0F")
+for item in items:
+    splited_item = item.split("\\t")
+    if(len(splited_item) > 1) and (splited_item not in self.files):
+        self.files.append(splited_item)
+    pass
+self.getting_fileList = False
+```
+
+It converts the received file-list string to an array with the file names.
 
 ### Opening file
 
+To open a file, the ``MAV_open_file(file_id)`` function is called. After the function is called it will wait for the current file size to differ from 0. If it does not do this after a certain time, it will call the function again in the hope the Java part will send the file size back.
+
+This is done as follow:
+```python
+self.size = 0
+
+self.getting_file = True
+payload = bytearray(251)
+# Command = download file
+payload[3] = 4
+payload[12] = file_id
+msg = self.vehicle.message_factory.file_transfer_protocol_encode(
+        0,0,0,payload
+    )
+self.vehicle.send_mavlink(msg)
+self.vehicle.flush()
+
+time.sleep(1)
+
+fail_counter = 0
+while size == 0:
+    time.sleep(0.5)
+    fail_counter = fail_counter + 1
+    if(fail_counter > 50):
+        fail_counter = 0
+        self.MAV_open_file(file_id)
+```
+
 ### Downloading file
 
+Before a file can be download, a file has to be opened using the ``Opening file`` function. If a file is open and the download function is called. This function calculates the total amount of packages should be requested and then with using a while loop, each packet is requested. Before a request is send, it will check the ``download_counter`` which is upped by the ``FTP Receiver`` function. If the ``download_counter`` is 500 packets behind the last requested packet, the download function will wait till the ``download_counter`` is only 100 or less packets behind before continuing.
+
+This is done as follow:
+```python
+self.getting_download = True
+packets = int(size) / (251-12)
+packets = math.ceil(packets) - 1
+time.sleep(1)
+self.downloaded_array = [None] * packets
+to_download = packets
+downloaded_counter = 0
+while True:
+    if(downloaded + 500 < downloaded_counter):
+        while downloaded + 150 < downloaded_counter:
+            time.sleep(0.025)
+    self.MAV_download_file(downloaded_counter)
+    time.sleep(0.01)
+    downloaded_counter = downloaded_counter + 1
+    if downloaded_counter == to_download + 1:
+        break
+self.redownload()
+```
+
+As you can see, after the while loop finished, the redownload function is called. This function will check each packet for data, if a packet has ``None`` instead of a byte-array as data, it will append the index of the missing packet to a list. This list will be used to redownload each packet.
+
+This is done as follow:
+```python
+ad_list = []
+for i in range(len(self.downloaded_array)):
+    if self.downloaded_array[i] == None:
+        redownload_list.append(i)
+if len(redownload_list) > 0:
+    for i in range(len(redownload_list)):
+        self.MAV_download_file(redownload_list[i])
+        time.sleep(0.0025)
+    time.sleep(2)
+    redownload()
+```
+
+This function will repeat until each packet is filled with byte-array data.
+
 ### Saving file
+
+Saving the file is done in a easy way: Each packet is added to one big byte-array and converted to an ``.JPG`` using the Python Pillow library. This is done as follow:
+
+```python
+full_array =[]
+for i in downloaded_array:
+        full_array += i
+bytes = bytearray(full_array)
+image = Image.open(io.BytesIO(bytes))
+image.save(file_name)
+```
