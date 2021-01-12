@@ -3,7 +3,7 @@ On this wiki page you can read what the python server is and how it fits into th
 [[_TOC_]]
 
 ## Field application
-The python server is part of the field application. In the background.js from the field application the python server is created.
+The python server is part of the field application. In the background.js from the field application the python server is created:
 
 ```javascript
 function createPythonProcess() {
@@ -25,3 +25,5 @@ function createPythonProcess() {
     });
 }
 ```
+
+If the app is in development mode it is not packaged and can be spawned. If the app is in production mode it the python server can only be started by using execFile. On
