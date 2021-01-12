@@ -75,3 +75,4 @@ http {
     }
 }
 ```
+In the configuration of nginx the rest api and the research platform are exposed. MongoDB is not being exposed since all the communication goes through nestjs.
