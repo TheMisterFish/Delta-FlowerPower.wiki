@@ -103,3 +103,11 @@ The string has the following format:
 | Start file name | File name | Stop filename | File size | End |
 | ------ | ------ | ------ | ------ | ------ | 
 | F | TestFile3.xml | \t | 223 | \0 |
+
+##### Open file
+
+The open file function downloads a file from the sd card to the app. After the download was complete the file will be read as a byte array. This byte array will be chopped in to smaller arrays of a maximum of 239 bytes. 
+
+The reason we "pre-chop" the byte array is related to performance. By "pre-chopping" the app will have less difficulty processing the ``Read file`` function and performs faster and better.
+
+##### Read file
