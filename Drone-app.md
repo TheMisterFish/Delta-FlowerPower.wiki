@@ -6,8 +6,16 @@ The drone app is made using Java in android studio. It uses the DJI Android mobi
 
 # Requirements
 
-To get the app up and running you'll need the following items:
-* 
+To get the app up and running you'll need the following android studio requirements:
+
+* Gralde 3.5.3
+* CMake 3.10.2
+* SDK 28 (minimal is 22)
+* NDK 22.0.5 (or higher) 
+
+# How the app works
+
+As stated above, the app acts as a bridge between the field application and the drone. This is done by using the Mavlink protocol. The application has a UDP receiver and sender which listens to mavlink messages. The messages are ported to the MAVLinkReceiver class which will send the message to the correct function by using a switch case.
 
 # Custom added
 
@@ -20,6 +28,24 @@ The mediaManager from the DJI SDK toolkit has also been enabled in the app to be
 
 Down here you'll read more about the different classes that where added:
 
-## CommandsManager
+### CommandsManager
+
+The commands manager listens to the CMD Mavlink commands.
+
+### MissionManager
+
+The mission manager receives the MAVLINK_MSG_ID_MISSION_ITEM commands which enable the use of DJI missions and waypoints. When a MAVLINK_MSG_ID_MISSION_ITEM is send it will be posted to the ``manage_mission`` function in the mission manager class. This function contains a switch case which checks the type of message. The following type of missions can be received and processed:
+
+| Message | Description |
+| ------ | ------ |
+| MAV_CMD_NAV_WAYPOINT| Adds a waypoint item to a new mission |
+| MAV_CMD_MISSION_START| Does nothing yet | 
+| MAV_CMD_NAV_LAND | Does nothing yet |
+| MAV_CMD_NAV_TAKEOFF | Does nothing yet |
+| MAV_CMD_NAV_RETURN_TO_LAUNCH | Does nothing yet |
+
+The class can be found here: [MissionManager.java](https://git.fhict.nl/I382949/flowerpower/-/tree/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/MAVLinkReceiver.java).
+
+### FTPManager
 
 The commands manager listens to the CMD Mavlink commands.
