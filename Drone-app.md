@@ -89,6 +89,8 @@ The FTP Manager enables the use of the basic FTP commands using Mavlink. Current
 * Open file for reading (download a file from the drone's sd card to the app)
 * Read file (Read file per packet of 239 bytes)
 
+The class can be found here: [FTPManager.java](https://git.fhict.nl/I382949/flowerpower/-/tree/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/FTPManager.java).
+
 ##### Fetch files
 
 The fetch files returns a list of files on the sd card. Since we are only allowed to send a maximum of 239 bytes of the Mavlink protocol it is adviced to follow the following steps when getting the file list:
