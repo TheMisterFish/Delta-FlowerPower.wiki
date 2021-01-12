@@ -3,7 +3,7 @@ On this wiki page you can read about how postman fits into the Flower Power proj
 [[_TOC_]]
 
 ## Requirements
- - Postman
+ - Postman ([download](https://www.postman.com/downloads/))
 
 ## Getting started
 To get started with postman you follow these steps:
