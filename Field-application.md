@@ -2,6 +2,22 @@ On this wiki page you can read what the Field application is and how it fits int
 
 [[_TOC_]]
 
+## Requirements
+ - Python 3.8.7
+ - Npm 6.13.4 (or higher)
+
+## Getting started
+
+### Development
+The python server is part of the field application! To start it you follow these steps:
+1. Clone or download the repository.
+2. Open the command line in `field_application`.
+3. Run `npm i`
+4. Run `python3 -m pip install -R ./public/backend/requirements.txt`
+5. Run `npm run electron:serve`.
+
+### Production
+To build it you change step 5 with this command: `npm run flowerpower:build`
 
 ## Electron
 For the Flower Power project the field application was created using Electron. Electron has several advantages compared to other desktop application frameworks:
@@ -77,3 +93,7 @@ In the field application there is a settings page. To open it you press on the c
 The folder structure of the field application can be seen below. In the Field application there are six main folders. The source folders are src and public. The npm packages are saved in node_modules. The build, dist_electron and field_app_build folders are dist folders. When you build the app the field application executable will be put under dist_electron. Inside the source folder there are two folders for the UI. These are the views and components folder. The api calls to the server are saved under the api folder. The calls to the local database and other local actions are saved under actions. In assets you can find the background image for the login screen. The router is used to define new routes and redirect the user if necessary. In plugins you can find Vuetify, the frontend library the field application uses. The temporary data is saved in stores which can be found in the store folder.
 
 ![field_app_folder_structure](uploads/c891d6d40dbceef190c39f8619cf0400/field_app_folder_structure.png)
+
+# Python server
+
+The field application makes use of the python server to run the AI models and Drone scripts. For more information on this topic visit [The python server wiki page](Python server)
