@@ -13,6 +13,8 @@ The python server is part of the field application! To start it you follow these
 3. Run `npm i`
 4. Run `npm run electron:serve`.
 
+To build it you change step 4 with this command: `npm run flowerpower:build`
+
 ## Field application
 The python server is part of the field application. In the background.js from the field application the python server is created:
 
