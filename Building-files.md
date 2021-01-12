@@ -30,9 +30,15 @@ Building the api.exe is a bit harder then building other files. The reason is th
 
 | Step nr. | Step name | Description |
 | ------ | ------ | ------ |
-| 1 |  | |
-| 1 |  | |
-| 1 |  | |
+| 1 | Create docker container | Creates a docker container based on the ``cdrx/pyinstaller-windows`` docker image. |
+| 2 | Chmod the fieldapp_entrypoint.sh | Enabled the execution of the fieldapp_entrypoint.sh |
+| 3 | Copy files to container | Copy all the source files from field_application to the new made container |
+| 4 | Commit the copy | Commit the copy so the files are in the new build container |
+| 5 | Run made container | Run the newly made container with fieldapp_entrypoint.sh as entrypoint |
+| 6 | Copy files from container | Copy the files from the new made container to the original source files |
+
+The python build container is removed in the ``post/always`` build step of the Jenkins file. 
+
 ## Field application setup
 
 ## Copy files
