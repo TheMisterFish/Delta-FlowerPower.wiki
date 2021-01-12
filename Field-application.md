@@ -74,6 +74,8 @@ After setting all the different options a check settings view is showed. Here yo
   <img src="./uploads/93d36fdbc2ed6da060466977129df044/image.png" width="48%" /> 
 </p>
 
+How the GPS cordinates are calculated can be found here: [calculate the different waypoints](Calculate waypoints).
+
 After checking all the settings the drone flow can be started by pressing the `start` button. This will bring you to a new page with a log box and a few control buttons to control the drone. This looks as following:
 
 ![image](uploads/045b30fcd35359b17102464d13e89414/image.png)
