@@ -154,3 +154,13 @@ As you can see in the first line `def detect(client, weights, img_size, confiden
 Here the bounding boxes are send back to the client.
 
 ### Drone script
+
+The drone script is used in the field application to connect to the drone and send messages to control the drone. Since the drone will be in the air, the drone script needs to have a solid connection with the controller. For this reason, the drone script is wrapped in a Threaded class which runs a while loop to keep alive.
+
+Inside the [api.py](https://git.fhict.nl/I382949/flowerpower/-/blob/master/field_application/public/backend/api.py) there are 4 main drone-script functions:
+
+* ``start_drone_script``: Start drone_script
+* ``safe_stop_drone_script``: Emergency(/safe) drone_script
+* ``stop_drone_script``: Stop drone_script
+* ``send_drone_message``: Send data to drone_script
+
