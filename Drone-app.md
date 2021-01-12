@@ -19,8 +19,20 @@ As stated above, the app acts as a bridge between the field application and the 
 
 # Mavlink
 
-Mavlink is a rather usefull protocol which can be used to control RC vehicles such as RC boats, RC cars but also drones.
+Mavlink is a rather usefull protocol which can be used to control RC vehicles such as RC boats, RC cars but also drones.  
+The protocol is a UDP based message protocol which can consist of a maximum of 251 bytes per message. The first 12 bytes are used as header data, the remaining 239 bytes can be used for byte data.
 
+The format of the protocol can be seen here below:
+
+```<INDEX> <CURRENT WP> <COORD FRAME> <COMMAND> <PARAM1> <PARAM2> <PARAM3> <PARAM4> <PARAM5/X/LATITUDE> <PARAM6/Y/LONGITUDE> <PARAM7/Z/ALTITUDE> <AUTOCONTINUE>```
+
+For more information about the Mavlink protocol you can check out the following pages:
+
+| Page | Expalins |
+| ------ | ------ |
+| [Mavlink home](https://mavlink.io/en/) | Introduction to mavlink |
+| [Common messages](https://mavlink.io/en/messages/common.html) | The common used mavlink messages |
+| [Micro services](https://mavlink.io/en/services/) | For usage of camera, ftp, and much more |
 # Custom added
 
 Though the app is forked from the Rosetta drone, a lot of custom functions and code had to be made to make sure the basic drone functions could be utilized. To make the code more readable it was devided in to different classes. The custom classes are:
