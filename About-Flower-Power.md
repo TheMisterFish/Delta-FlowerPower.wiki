@@ -41,7 +41,7 @@ The description of the C1 and C2 models and the ERD can be found on the Google D
 https://docs.google.com/document/d/1eSJwW6OLRmrHpKdurMdM97w30baIAsbezhOkjO6uwsE
 
 ## Analysis document
-After making the C4 models and the ERD the analysis document was created. With the help of thi analysis there was more insight in the project. In this document the following components have been analysed:
+After making the C4 models and the ERD the analysis document was created. With the help of this analysis there was more insight in the project. In this document the following components have been analysed:
 
 - Research platform
 - Field application
