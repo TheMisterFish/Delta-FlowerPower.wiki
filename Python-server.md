@@ -34,6 +34,7 @@ pythonProcess.stdout.on('data', function(data) {
     })
 ```
 
+## Python server
 The python server can be found under public/backend/api.py. The initialization of the server looks like this:
 
 ```python
