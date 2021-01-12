@@ -116,7 +116,11 @@ Before the images are going through the detection ai they are first splitted int
         client, weights_directory, image_size, confidence, TEMP_PATH))`. By doing this the websocket server can still do other actions like sending messages back to the client.
 
 ### Splitter
-The splitter prepares the images for the detection ai. The splitter has a naming convention for the splitted images: `new_image_name = f'{image[:-4]}#{width_counter}_{height_counter}#.JPG'` The `width_counter` and the `height_counter` keep track of the position of the splitted image in the original image. By keeping track of this it is possible to reconstruct the original image. This position is also used in the detection script. The detection script uses this as an offset for the detection boxes.
+The splitter prepares the images for the detection ai. The splitter has a naming convention for the splitted images: 
+```python
+new_image_name = f'{image[:-4]}#{width_counter}_{height_counter}#.JPG'
+```
+The `width_counter` and the `height_counter` keep track of the position of the splitted image in the original image. By keeping track of this it is possible to reconstruct the original image. This position is also used in the detection script. The detection script uses this as an offset for the detection boxes.
 
 ### YOLO V5 detection
 The YOLO V5 detection is done with this script:
