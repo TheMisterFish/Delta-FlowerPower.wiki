@@ -42,3 +42,11 @@ On this page new researches can be added. To add a research the following fields
 - Area
 
 Once the research is created it can be used in the field application.
+
+## Area page
+The UI for creating an area looks like this:
+
+As you can see to create an area a google maps map is used to define the area boundaries. The slider under the map determines the rotation of the selected area. Just like a research an area also needs a name and a description.
+
+## Model page
+On the model page the available ai models are listed. Once you click on an ai model you get the possibility to upload weights for the model. It is also possible to remove the weights.
