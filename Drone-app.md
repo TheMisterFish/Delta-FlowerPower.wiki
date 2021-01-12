@@ -30,11 +30,13 @@ Down here you'll read more about the different classes that where added:
 
 ### CommandsManager
 
-The commands manager listens to the CMD Mavlink commands.
+The commands manager receives all the ``MAVLINK_MSG_ID_COMMAND_LONG`` commands which are used to send simple command to the drone which it has to execute.
+
+The class can be found here: [MissionManager.java](https://git.fhict.nl/I382949/flowerpower/-/tree/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/MAVLinkReceiver.java).
 
 ### MissionManager
 
-The mission manager receives the MAVLINK_MSG_ID_MISSION_ITEM commands which enable the use of DJI missions and waypoints. When a MAVLINK_MSG_ID_MISSION_ITEM is send it will be posted to the ``manage_mission`` function in the mission manager class. This function contains a switch case which checks the type of message. The following type of missions can be received and processed:
+The mission manager receives the ``MAVLINK_MSG_ID_MISSION_ITEM`` commands which enable the use of DJI missions and waypoints. When a ``MAVLINK_MSG_ID_MISSION_ITEM`` is send it will be posted to the ``manage_mission`` function in the mission manager class. This function contains a switch case which checks the type of message. The following type of missions can be received and processed:
 
 | Message | Description |
 | ------ | ------ |
