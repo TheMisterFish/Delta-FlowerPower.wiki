@@ -205,6 +205,13 @@ The send message function allows to communicate with the drone using basic impor
 | ------ | ------ |
 | vehicle_connect | cell |
 | downloadFile | cell |
-| downloadFile | cell |
-| downloadFile | cell |
-| downloadFile | cell |
+| downloadUnknownFiles | cell |
+| getFileList | cell |
+| initFileList | cell |
+| goHome | cell |
+| doLand | cell |
+| aimGimbal | cell |
+| homeGimbal | cell |
+| doPauze | cell |
+| doResume | cell |
+| doResume | cell |
