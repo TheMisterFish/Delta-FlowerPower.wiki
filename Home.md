@@ -36,6 +36,11 @@ In this section you'll read about what has to be done before the project can be 
 - [ ] Todo example 
 - [x] Done example
 
+<hr>
+
 Down here you'll read about the future wishes for the project. These are features we would like to see back in the project but are not necessary for production.
 
 ## Future wishes
+
+- [ ] Future example 
+- [x] Future example
