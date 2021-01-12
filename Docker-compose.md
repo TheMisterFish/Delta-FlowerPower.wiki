@@ -1,0 +1,1 @@
+The project makes use of docker-compose to easily startup and deploy the project. On this page you'll read about the configuration of docker-compose in the Flower Power project.
