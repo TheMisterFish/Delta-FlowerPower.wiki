@@ -22,6 +22,7 @@ Welcome to the Git wiki from the Flower Power project. In this git repository is
 * [Calculate waypoints](Calculate waypoints)
 * [Droneapp-Python FTP](Droneapp-Python FTP)
 * [Building files](Building files)
+* [Python server](Python server)
 
 ## Deployment and CI/CD
 
