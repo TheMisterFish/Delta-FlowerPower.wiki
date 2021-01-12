@@ -90,7 +90,7 @@ def onMessage(self, payload, isBinary):
 ```
 As you can see the onMessage function is a big if statement which relies on `message[0]`. `message[0]` contains the action that the python server needs to execute. In the first if statement you can see that it checks if the action is `DETECT_IMAGES`.
 
-The simple_detect_action function can be seen below:
+The `DETECT_IMAGES` action executes the simple_detect_action function which can be seen below:
 ```python
 def simple_detect_action(client, weights_directory, input_directory, confidence, image_size):
     client.sendSocketMessage("Splitting images")
@@ -114,6 +114,9 @@ def simple_detect_action(client, weights_directory, input_directory, confidence,
 ```
 Before the images are going through the detection ai they are first splitted into smaller images. This is done using the `split_images` function. This function splits the images and puts them in a temporary folder. After the images are splitted the detection script is executed. The detection script gets executed on a different thread: `thread = threading.Thread(target=detect, args=(
         client, weights_directory, image_size, confidence, TEMP_PATH))`. By doing this the websocket server can still do other actions like sending messages back to the client.
+
+### Splitter
+The splitter prepares the images for the detection ai. The splitter has a naming convention for the splitted images: `new_image_name = f'{image[:-4]}#{width_counter}_{height_counter}#.JPG'` The `width_counter` and the `height_counter` keep track of the position of the splitted image in the original image. By keeping track of this it is possible to reconstruct the original image. This position is also used in the detection script. The detection script uses this as an offset for the detection boxes.
 
 ### YOLO V5 detection
 The YOLO V5 detection is done with this script:
