@@ -33,3 +33,10 @@ The following items can be found in the navigation menu:
  - The areas section is where areas can be created edited viewed or deleted
  - The models section, here are all the available models and the possibility to upload weights
  - The users section, here you can add and view users
+
+## Research page
+On this page new researches can be added. To add a research the following fields need to be filled in:
+
+- Name
+- Description
+- Area
