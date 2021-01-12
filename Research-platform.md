@@ -23,7 +23,7 @@ On opening the research platform you will see the landing screen. This is the lo
 
 You can login with one of the two initial accounts. These accounts can be found at the MongoDB page.
 
-#Navigation menu
+## Navigation menu
 The following items can be found in the navigation menu:
 
 ![sidebar](uploads/3c7f3db4a22e0722911f0051d783a084/sidebar.png)
