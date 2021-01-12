@@ -21,6 +21,7 @@ Welcome to the Git wiki from the Flower Power project. In this git repository is
 * [Postman](Postman)
 * [Calculate waypoints](Calculate waypoints)
 * [Droneapp-Python FTP](Droneapp-Python FTP)
+* [Building files](Building files)
 
 ## Deployment and CI/CD
 
