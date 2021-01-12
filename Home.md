@@ -34,9 +34,6 @@ In this section you'll read about what has to be done before the project can be 
 
 ## Todo
 
-- [ ] Todo example 
-- [x] Done example
-
 | Todo | Description |
 |------|---------|
 | Docker images | Upload the docker images to a remote repository ([Dockerhub](https://hub.docker.com)) |
