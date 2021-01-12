@@ -169,6 +169,8 @@ When the drone_script thread is called, it is called by the web-socket server cl
 
 #### Start drone script
 
+> Called by "DRONE_INIT" Message
+
 The start drone_script function will start the thread which controls the drone. The function contains 4 important parameters:  
 * client              - The web-socket client which enables the send message function
 * connection_string   - The connection string to connect to the drone-app
@@ -177,6 +179,7 @@ The start drone_script function will start the thread which controls the drone. 
 
 #### safe stop drone script
 
+> Called by "DRONE_INIT" Message
 The safe stop function will try to safely stop the drone. Inside the drone-script this will call the following methods:
 
 ```python
@@ -201,17 +204,17 @@ The stop function will instantly stop the drone-script thread in a unsafe matter
 
 The send message function allows to communicate with the drone using basic important functions. The functions are listed in the table below:
 
-| Function | header |
-| ------ | ------ |
-| vehicle_connect | cell |
-| downloadFile | cell |
-| downloadUnknownFiles | cell |
-| getFileList | cell |
-| initFileList | cell |
-| goHome | cell |
-| doLand | cell |
-| aimGimbal | cell |
-| homeGimbal | cell |
-| doPauze | cell |
-| doResume | cell |
-| doResume | cell |
+| Function | Description | Params |
+| ------ | ------ |  ------ |
+| vehicle_connect | Connects the vehicle | None |
+| downloadFile | Downloads a file | file_id, file_name (data [0] and [1]) |
+| downloadUnknownFiles | Download all new files | None |
+| getFileList | Gets file list from sd card | None |
+| initFileList | Get initial files form sd card to ignore | None |
+| goHome | Send drone home | None |
+| doLand | Lands drone on current position | None |
+| aimGimbal | Points the camera down | None |
+| homeGimbal | Points the camera to 0 degrees | None |
+| doPauze | Pauze the drone (mid-mission) | None |
+| doStartMission | Start a mission | None |
+| addWaypoints | Create a mission using waypoints | heading, waypoints (data [0] and [1]) |
