@@ -84,4 +84,22 @@ The class can be found here: [MissionManager.java](https://git.fhict.nl/I382949/
 
 ### FTPManager
 
-The commands manager listens to the CMD Mavlink commands.
+The FTP Manager enables the use of the basic FTP commands using Mavlink. Currently the following FTP actions are added to the drone app:
+* Fetch files (Returns a list of files on the drone's sd card)
+* Open file for reading (download a file from the drone's sd card to the app)
+* Read file (Read file per packet of 239 bytes)
+
+##### Fetch files
+
+The fetch files returns a list of files on the sd card. Since we are only allowed to send a maximum of 239 bytes of the Mavlink protocol it is adviced to follow the following steps when getting the file list:
+
+1. Get all files, returns a string of maximal 239 bytes.
+2. Count files found in the string.
+3. Get all files with a offset of the counted files of the previous string.
+
+The string has the following format:
+```FTestFile3.xml\t223\0FTestFile4.xml\t755568\0FTestFile5.xml\t11111\0```
+
+| Start file name | File name | Stop filename | File size | End |
+| ------ | ------ | ------ | ------ | ------ | 
+| F | TestFile3.xml | \t | 223 | \0 |
