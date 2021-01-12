@@ -36,13 +36,42 @@ In the constructor certain variables and classes are set and used. The construct
 
 ### manage_ftp
 
-When receiving a FTP command in the [MAVlinkReceiver.java](https://git.fhict.nl/I382949/flowerpower/-/blob/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/MAVLinkReceiver.java) class, this command is send to the manage_ftp function inside the [FTPManager.java](https://git.fhict.nl/I382949/flowerpower/-/blob/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/FTPManager.java). The function contains a switch case which will check which command code is send. Which command codes invoke which methods can be seen in the table below:
+When receiving a FTP command in the [MAVlinkReceiver.java](https://git.fhict.nl/I382949/flowerpower/-/blob/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/MAVLinkReceiver.java) class, this command is send to the manage_ftp function inside the [FTPManager.java](https://git.fhict.nl/I382949/flowerpower/-/blob/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/FTPManager.java). 
 
-| Code | Code value | Method |
+First the manage_ftp function will get certain values for later use. These are the `session_id`, `OPcode` and the `offset`. The `offset` is calculated using the ``getOffset`` function.
+ 
+The function contains a switch case which will check which command code is send. Which command codes invoke which methods can be seen in the table below:
+
+| OPcode | Name | Method |
 | ------ | ------ | ------ |
-| cell | cell | cell |
-| cell | cell | cell |
-| cell | cell | cell |
-| cell | cell | cell |
+| 3 | ListDirectory | fetchFiles |
+| 4 | OpenFileRO | openFile |
+| 5 | ReadFile | readFile |
+
+### getOffset
+
+The ``getOffset`` function returns the offset integer from the header data of a message. When the [MAVlinkReceiver.java](https://git.fhict.nl/I382949/flowerpower/-/blob/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/MAVLinkReceiver.java) receives the byte data, it automatically converts it to short values. The problem with short values is that a short is made up using 2 bytes. This means that for each short, only the first byte is interesting.
+
+To get this offset the following function is ran:
+
+```java
+byte[] byteArray = new byte[4];
+
+for(int i = 0; i <= 3; i++){
+    int added = 8 + i;
+    short x = new Short(payload[added]);
+    byteArray[i] = (byte)(x & 0xff);
+};
+
+int offset = ByteBuffer.wrap(byteArray).getInt();
+return offset;
+```
+
+This function gets the first byte of the short values 8 till 11. Then this small byte-array containing 4 bytes is converted to a big integer number and returned as the final offset value. 
+
+### fetchFiles
+
+The fetchFiles function returns all files found on the sd card of the drone. More about this function can be read [here]().
+
 
 ## Python part
