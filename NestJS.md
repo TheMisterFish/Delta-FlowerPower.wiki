@@ -38,10 +38,48 @@ The Locations module is used to create locations used in researches. These locat
 
 ### Researches
 
+The researches module is used to create new researches which can be selected in the field application. A research contains a location and the user information of the person who made the research. 
+
+If a research is conducted in the field application, the data of that research will be saved as a session which is linked to the research.
+
 ### Sessions
+
+The session module allows users to upload data gained from a research. In the research platform this data can be viewed. Sessions allow multiple users to conduct the same research without the data interfering with each other.
 
 ## Public folder
 
+The public folder contains the following folders:
+
+* public/files/weights
+* public/files/builds
+
+### Weights
+
+The weights stored in the public folder are stored using the ID of the AI model. This looks like this:
+```./public/files/weights/5ffc8030e383f143f8ab4cff/best.pt```
+
+In the example above, the id ``5ffc8030e383f143f8ab4cff`` refers to the YoloV5 model which is defined in the database NestJS uses.
+
+### Builds
+
+The builds folder contains the field application and drone app apk. The field application can be download in two ways:
+1. Getting the win-bundeled.zip
+2. Getting the setup.exe
+
+The drone apk is zipped to enable downloading it.
+
+All files are generated as a step inside the Jenkinsfile. More information about this can be found [here](Jenkins setup).
+
 ## Tests
+
+The NestJS application also includes unit test files. In each module you will find a ``{name}.service.spec.ts`` file. 
+
+When running the test command, each of these files will be ran. If there are 0 errors, the test will complete. This is used inside of Jenkins to make sure everything can and will build correctly.
+
+To run the unit tests, run the following command:
+
+> ```npm run test```
+
+
 
 
