@@ -9,6 +9,7 @@ Welcome to the Git wiki from the Flower Power project. In this git repository is
 
 * [Field application](Field application)
 * [Research platform](Research platform)
+* [Drone app](Drone app)
 * [NestJS](NestJS)
 * [MongoDB](MongoDB)
 * [Nginx](Nginx)
@@ -17,3 +18,8 @@ Welcome to the Git wiki from the Flower Power project. In this git repository is
 
 * [Postman](Postman)
 * [Calculate waypoints](Calculate waypoints)
+
+# Deployment and CI/CD
+
+* [Jenkins setup](Jenkins setup)
+* [Docker](Docker)
