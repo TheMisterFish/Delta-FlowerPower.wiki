@@ -16,7 +16,7 @@ When the Python part receives a packet, it will be saved in a list array contain
 
 When the Python part is requesting the packages, it does this in a for loop. Each time before sending a request it checks the receive counter. If the received counter is 500 packets behind the sending packets function, it will wait until the received counter is only 100 packets behind. Then it will start spamming requests again.
 
-After a while the for loop is done and all requests where send. Now the Python part loops through the list array and checks if each value in the list array contains a byte array. If the list array contains a ``None`` Value, it will save the index of the position of the ``None`` value in a sepperate list. After checking the whole list array, we can loop through the new list and gather the last missing packets.  
+After a while the for loop is done and all requests were sent. Now the Python part loops through the list array and checks if each value in the list array contains a byte array. If the list array contains a ``None`` Value, it will save the index of the position of the ``None`` value in a sepperate list. After checking the whole list array, we can loop through the new list and gather the last missing packets.  
 This process is repeated until the list array containing the different byte arrays is fully filled.
 
 The list array containing the byte arrays is transformed into one huge byte-array and then transformed to a ``.JPG`` file format. Now the download is complete and a new image should be saved.
@@ -43,7 +43,7 @@ When receiving a FTP command in the [MAVlinkReceiver.java](https://git.fhict.nl/
 
 First the manage_ftp function will get certain values for later use. These are the `session_id`, `OPcode` and the `offset`. The `offset` is calculated using the ``getOffset`` function.
  
-The function contains a switch case which will check which command code is send. Which command codes invoke which methods can be seen in the table below:
+The function contains a switch case which will check which command code is sent. Which command codes invoke which methods can be seen in the table below:
 
 | OPcode | Name | Method |
 | ------ | ------ | ------ |
@@ -135,7 +135,7 @@ The readFile function is a bit easier since we already converted the file we wan
             data[4] = (byte) bytes_to_add_size;
 ```
 
-After some basic check to see if there is a file loaded and the offset of which packet of the file you want to get is not non-existent the packet you requested is send. This is done as follow:
+After some basic check to see if there is a file loaded and the offset of which packet of the file you want to get is not non-existent the packet you requested is sent. This is done as follow:
 
 ```java
 for (int i = 0; i < bytes_to_add_size; i++) {
@@ -270,7 +270,7 @@ while size == 0:
 
 ### Downloading file
 
-Before a file can be download, a file has to be opened using the ``Opening file`` function. If a file is open and the download function is called. This function calculates the total amount of packages should be requested and then with using a while loop, each packet is requested. Before a request is send, it will check the ``download_counter`` which is upped by the ``FTP Receiver`` function. If the ``download_counter`` is 500 packets behind the last requested packet, the download function will wait till the ``download_counter`` is only 100 or less packets behind before continuing.
+Before a file can be download, a file has to be opened using the ``Opening file`` function. If a file is open and the download function is called. This function calculates the total amount of packages should be requested and then, using a while loop, each packet is requested. Before a request is sent, it will check the ``download_counter`` which is upped by the ``FTP Receiver`` function. If the ``download_counter`` is 500 packets behind the last requested packet, the download function will wait till the ``download_counter`` is only 100 or less packets behind before continuing.
 
 This is done as follow:
 ```python
