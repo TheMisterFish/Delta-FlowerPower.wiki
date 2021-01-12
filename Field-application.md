@@ -2,6 +2,7 @@ On this wiki page you can read what the Field application is and how it fits int
 
 [[_TOC_]]
 
+
 ## Electron
 For the Flower Power project the field application was created using Electron. Electron has several advantages compared to other desktop application frameworks:
 
