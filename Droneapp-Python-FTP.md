@@ -80,4 +80,8 @@ The openFile function downloads a file from the drone sd card to the drone app. 
 int file_id = new Short(msg_ftp_item.payload[12]).intValue();
 ```
 
+When downloading the file was successful, the file is read into a temporary variable as a big byte-array containing all byte data of the file.
+
+After this the total packets variable is calculated by dividing the byte-array length by 239 (the amount of bytes we can send as data). 
+
 ## Python part
