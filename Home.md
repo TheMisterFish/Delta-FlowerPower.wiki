@@ -1,1 +1,19 @@
-Welcome to the Git wiki from the Flower Power project. In this git repository is the source code from the project. There are also references to research documents which are on Google Drive. You can read those documents with the provided link. Using the table of contents below you can navigate to the different sections of the wiki.
+Welcome to the Git wiki from the Flower Power project. In this git repository is the source code from the project. Using the table of contents below you can navigate to the different sections of the wiki.
+
+# About Flower Power
+
+* [About Flower Power](About Flower Power)
+* [Project structure](Project structure)
+
+# Different parts of the project
+
+* [Field application](Field application)
+* [Research platform](Research platform)
+* [NestJS](NestJS)
+* [MongoDB](MongoDB)
+* [Nginx](Nginx)
+
+# Extra information
+
+* [Postman](Postman)
+* [Calculate waypoints](Calculate waypoints)
