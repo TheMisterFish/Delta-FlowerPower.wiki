@@ -51,8 +51,9 @@ As you can see in the screenshot above there are three types of settings:
 The flight settings determine the height that the drone will fly at. The camera settings determine the images that the drone will take. The other settings include the possibility to make use of FTP. Choosing this option the drone will send the images which it took to your computer using FTP. Leave this blank and the images will be saved on the SD card. Which you can insert into your computer after the drone is finished.
 
 After setting all the different options a check settings view is showed. Here you can control all the settings one last time and calculate the waypoints the drone will fly. This looks as following:
+
 <p float="left">
-  <img src="(/uploads/9485210901fb96a37fd59a0c14dba8de/image.png)" width="200" />
+  <img src="/uploads/9485210901fb96a37fd59a0c14dba8de/image.png" width="200" />
   <img src="/uploads/9485210901fb96a37fd59a0c14dba8de/image.png" width="200" /> 
 </p>
 
