@@ -17,6 +17,10 @@ To get the app up and running you'll need the following android studio requireme
 
 As stated above, the app acts as a bridge between the field application and the drone. This is done by using the Mavlink protocol. The application has a UDP receiver and sender which listens to mavlink messages. The messages are ported to the MAVLinkReceiver class which will send the message to the correct function by using a switch case.
 
+# Mavlink
+
+Mavlink is a rather usefull protocol which can be used to control RC vehicles such as RC boats, RC cars but also drones.
+
 # Custom added
 
 Though the app is forked from the Rosetta drone, a lot of custom functions and code had to be made to make sure the basic drone functions could be utilized. To make the code more readable it was devided in to different classes. The custom classes are:
@@ -32,7 +36,7 @@ Down here you'll read more about the different classes that where added:
 
 The commands manager receives all the ``MAVLINK_MSG_ID_COMMAND_LONG`` commands which are used to send simple command to the drone which it has to execute.
 
-The class can be found here: [MissionManager.java](https://git.fhict.nl/I382949/flowerpower/-/tree/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/MAVLinkReceiver.java).
+The class can be found here: [CommandsManager.java](https://git.fhict.nl/I382949/flowerpower/-/tree/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/CommandsManager.java).
 
 ### MissionManager
 
@@ -46,7 +50,7 @@ The mission manager receives the ``MAVLINK_MSG_ID_MISSION_ITEM`` commands which 
 | MAV_CMD_NAV_TAKEOFF | Does nothing yet |
 | MAV_CMD_NAV_RETURN_TO_LAUNCH | Does nothing yet |
 
-The class can be found here: [MissionManager.java](https://git.fhict.nl/I382949/flowerpower/-/tree/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/MAVLinkReceiver.java).
+The class can be found here: [MissionManager.java](https://git.fhict.nl/I382949/flowerpower/-/tree/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/MissionsManager.java).
 
 ### FTPManager
 
