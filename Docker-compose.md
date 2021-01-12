@@ -7,9 +7,9 @@ In the Flower project we use **Docker compose version 3.7** and the docker-compo
 ## Services
 
 The docker compose file contains in total 3 services. These are:
-* fp_nestjs
-* db
-* nginx
+* fp_nestjs,   the flower power nestjs server
+* db,          the mongodb database
+* nginx,       the nginx webserver
 
 ### fp_nestjs
 
