@@ -17,7 +17,7 @@ At the start of the script, the different points used in the calculations are ga
 
 After this the longest side is calculated. This is used to calculate what the width side and the height side of the selected location is. This is also important to know which way the drone will look when making a image.
 
-This is done using the ``bearing`` function inside this file. This will return the direction is between towo gps points.
+This is done using the ``bearing`` function inside this file. This will return the direction is between two gps points.
 
 ```javascript
         // Get longest side
