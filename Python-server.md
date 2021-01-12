@@ -2,6 +2,15 @@ On this wiki page you can read what the python server is and how it fits into th
 
 [[_TOC_]]
 
+# Requirements and installation
+
+The requirements of the python server can be found in [``field_application/public/backend/requirements.txt``](https://git.fhict.nl/I382949/flowerpower/-/blob/master/field_application/public/backend/requirements.txt)
+
+To install the requirements run the following command using python 3.8.7:
+
+> python -m pip install -R /field_application/public/backend/requirements.txt
+
+
 ## Field application
 The python server is part of the field application. In the background.js from the field application the python server is created:
 
