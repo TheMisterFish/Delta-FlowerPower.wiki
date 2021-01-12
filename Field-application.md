@@ -63,4 +63,4 @@ In the field application there is a settings page. To open it you press on the c
 
 ### Folder structure
 
-![field_app_folder_structure](uploads/c891d6d40dbceef190c39f8619cf0400/field_app_folder_structure.png) The folder structure of the field application can be seen on the left side.
+![field_app_folder_structure](uploads/c891d6d40dbceef190c39f8619cf0400/field_app_folder_structure.png) The folder structure of the field application can be seen on the left side. In the Field application there are six main folders. The source folders are src and public. The npm packages are saved in node_modules. The build, dist_electron and field_app_build folders are dist folders. When you build the app the field application executable will be put under dist_electron. Inside the source folder there are two folders for the UI. These are the views and components folder.
