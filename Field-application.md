@@ -58,6 +58,9 @@ After detecting the images the results are saved locally on the computer. You ca
 
 ### Settings
 In the field application there is a settings page. To open it you press on the cogwheel in the bottom right of the dashboard. On the settings page you can download the researches, aimodels and weights. There is also the possibility to logout and login with another user. The settings screen can be seen below:
+
 ![field_app_settings](uploads/4e937de702ef94fd77882f37f3068977/field_app_settings.png)
 
 ### Folder structure
+
+![field_app_folder_structure](uploads/c891d6d40dbceef190c39f8619cf0400/field_app_folder_structure.png)
