@@ -3,7 +3,7 @@ On this wiki page you can read about how MongoDB fits into the Flower Power proj
 [[_TOC_]]
 
 ## Requirements
- - Docker([download](https://docs.docker.com/desktop/))
+ - Docker ([download](https://docs.docker.com/desktop/))
 
 ## Getting started
 To get started with MongoDB you follow these steps:
@@ -37,4 +37,12 @@ mongo -- "$MONGO_INITDB_DATABASE" <<EOF
         password: "$INITIAL_PASSWORD"
     });
 EOF
+```
+With this seed two initial users are created. These users are:
+
+```markdown
+| Email| Password |
+|------|---------|
+| researcher@flowerpower.com | Admin1234 |
+| admin@flowerpower.com | Admin1234 |
 ```
