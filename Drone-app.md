@@ -13,6 +13,23 @@ To get the app up and running you'll need the following android studio requireme
 * SDK 28 (minimal is 22)
 * NDK 22.0.5 (or higher) 
 
+# Building from source
+
+1. Clone or download the repository.
+
+2. In Android Studio, select **File->New->Import Project** and navigate to the downloaded folder.
+ 
+3. Sign up for the DJI Developer Program at https://developer.dji.com/mobile-sdk/ and create an Application key. The package name should be sq.rogue.rosettadrone.
+ 
+4. Create a new file called keys.xml in the /values folder, and insert the following:
+    ```
+    <?xml version="1.0" encoding="utf-8"?>
+    <resources>
+        <string name="dji_key">INSERT KEY HERE</string>
+    </resources>
+    ```
+    
+5. Run **Build->Make Project**
 # How the app works
 
 As stated above, the app acts as a bridge between the field application and the drone. This is done by using the Mavlink protocol. The application has a UDP receiver and sender which listens to mavlink messages. The messages are ported to the MAVLinkReceiver class which will send the message to the correct function by using a switch case.
