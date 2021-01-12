@@ -21,4 +21,28 @@ The list array containing the byte arrays is transformed into one huge byte-arra
 
 ## Java part
 
+The FTP functions inside of the Java part can be found in the [FTPManager.java](https://git.fhict.nl/I382949/flowerpower/-/blob/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/FTPManager.java) file. In here we the following functions:
+
+* Constructor 
+* manage_ftp
+* getOffset
+* fetchFiles
+* openFile
+* readFile
+
+### Constructor
+
+In the constructor certain variables and classes are set and used. The constructor uses the parent activity which can be found in the [MainActivity.java](https://git.fhict.nl/I382949/flowerpower/-/blob/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/MainActivity.java), the drone model which can be found in the [DroneModal.java](https://git.fhict.nl/I382949/flowerpower/-/blob/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/DroneModel.java) and the two variables currentFile and currentFileInPackets.
+
+### manage_ftp
+
+When receiving a FTP command in the [MAVlinkReceiver.java](https://git.fhict.nl/I382949/flowerpower/-/blob/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/MAVLinkReceiver.java) class, this command is send to the manage_ftp function inside the [FTPManager.java](https://git.fhict.nl/I382949/flowerpower/-/blob/master/droneapp/app/src/main/java/sq/rogue/rosettadrone/FTPManager.java). The function contains a switch case which will check which command code is send. Which command codes invoke which methods can be seen in the table below:
+
+| Code | Code value | Method |
+| ------ | ------ | ------ |
+| cell | cell | cell |
+| cell | cell | cell |
+| cell | cell | cell |
+| cell | cell | cell |
+
 ## Python part
