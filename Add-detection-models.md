@@ -7,7 +7,7 @@ At this moment the project is build using one detection model which is YoloV5. T
 
 ## Postman
 
-![postman_call](uploads/42c0382c41cff7067bcc85bae39c1b49/postman_call.png)
+![add_aimodel](uploads/919f8fc8aa0a7c877d06620bf0569a1a/add_aimodel.png)
 
 In the screenshot above you can see the post call for creating an ai model. By using this call a new ai model gets created in the database. The research platform and the field application will recognize the new AI and you will be able to select it.
 
