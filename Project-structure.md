@@ -1,4 +1,4 @@
-On this wiki page you can read how the project structure of the Flower Power project is.
+On this wiki page you can read what the project structure of the Flower Power project looks like.
 
 [[_TOC_]]
 
