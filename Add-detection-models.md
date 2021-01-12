@@ -13,6 +13,37 @@ The next step is to upload weights for the ai model. Each ai model uses differen
 
 After the weights are uploaded there is one step remaining. This is implementing the ai model in the field application. To do this you need to add the python code for the desired ai model to the [python server](Python server). 
 
-Explain how the model also needs to be added to the field application
+To add the model to the python server take a look at the code below:
 
-Conclusion?
+```
+    def onMessage(self, payload, isBinary):
+        self.sendSocketMessage("RECEIVED PAYLOAD!")
+        message = json.loads(payload)
+        if message[0] == "DETECT_IMAGES":
+            thread = threading.Thread(
+                target=simple_detect_action, args=(self, message[1], message[2], float(message[3]), int(float(message[4])))).start()
+        if message[0] == "DRONE_INIT":
+            connection_string = message[1]
+            ftp = message[2]
+            fly_height = message[3]
+            thread = threading.Thread(
+                target=start_drone_script, args=[self, connection_string, ftp, fly_height]).start()
+        if message[0] == "DRONE_EMERGENCY_STOP":
+            thread = threading.Thread(
+                target=safe_stop_drone_script, args=[self]).start()
+        if message[0] == "DRONE_STOP":
+            thread = threading.Thread(
+                target=safe_stop_drone_script, args=[self]).start()
+        if message[0] == "DRONE_MESSAGE":
+            msg = message[1]
+            data = message[2]
+            thread = threading.Thread(
+                target=send_drone_message, args=[self, msg, data]).start()
+
+```
+As you can see the `message[0]` determines the action that the python server needs to execute. At this moment the only detection action is `DETECT_IMAGES`. This executes the `simple_detect_action` function. You could change the action into the following:
+
+ - `DETECT_IMAGES_YOLOV5`
+ - `DETECT_IMAGES_FASTER_R-CNN`
+
+Then you can handle those two messages separately. When the YoloV5 action is requested the python server executes the YoloV5 script. Same goes for the Faster R-CNN script.
