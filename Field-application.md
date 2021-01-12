@@ -63,4 +63,4 @@ In the field application there is a settings page. To open it you press on the c
 
 ### Folder structure
 
-![field_app_folder_structure](uploads/c891d6d40dbceef190c39f8619cf0400/field_app_folder_structure.png)
+![field_app_folder_structure](uploads/c891d6d40dbceef190c39f8619cf0400/field_app_folder_structure.png) The folder structure of the field application can be seen on the left side.
