@@ -4,7 +4,7 @@ On this wiki page you can read what the python server is and how it fits into th
 
 ## Requirements
  - Python 3.8.7
- - Npm 6.13.4
+ - Npm 6.13.4 (or higher)
 
 ## Getting started
 The python server is part of the field application! To start it you follow these steps:
