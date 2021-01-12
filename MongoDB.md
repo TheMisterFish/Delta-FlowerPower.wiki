@@ -38,6 +38,8 @@ mongo -- "$MONGO_INITDB_DATABASE" <<EOF
     });
 EOF
 ```
+
+## Initial users
 With this seed two initial users are created. These users are:
 
 
