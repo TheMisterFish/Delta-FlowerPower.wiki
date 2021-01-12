@@ -33,3 +33,14 @@ pythonProcess.stdout.on('data', function(data) {
         console.log('PYTHON: stdout:', data.toString());
     })
 ```
+
+The python server can be found under public/backend/api.py. The initialization of the server looks like this:
+
+```python
+if __name__ == '__main__':
+    factory = WebSocketServerFactory("ws://127.0.0.1:9000")
+    factory.protocol = MyServerProtocol
+
+    reactor.listenTCP(9000, factory)
+    reactor.run()
+``` 
