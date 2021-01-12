@@ -1,0 +1,1 @@
+This wiki page explains how to add new detection models
