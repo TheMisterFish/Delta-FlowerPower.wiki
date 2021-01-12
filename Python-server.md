@@ -2,6 +2,9 @@ On this wiki page you can read what the python server is and how it fits into th
 
 [[_TOC_]]
 
+## Requirements
+Python 3.8.7
+
 ## Getting started
 The python server is part of the field application! To start it you follow these steps:
 1. Clone or download the repository.
