@@ -90,6 +90,31 @@ def onMessage(self, payload, isBinary):
 ```
 As you can see the onMessage function is a big if statement which relies on `message[0]`. `message[0]` contains the action that the python server needs to execute. In the first if statement you can see that it checks if the action is `DETECT_IMAGES`.
 
+The simple_detect_action function can be seen below:
+```python
+def simple_detect_action(client, weights_directory, input_directory, confidence, image_size):
+    client.sendSocketMessage("Splitting images")
+
+    if not os.path.exists(TEMP_PATH):
+        os.makedirs(TEMP_PATH)
+    else:
+        shutil.rmtree(TEMP_PATH)
+        os.makedirs(TEMP_PATH)
+
+    split_images(input_directory, TEMP_PATH, image_size)
+
+    client.sendSocketMessage("Executing simple detect script")
+    thread = threading.Thread(target=detect, args=(
+        client, weights_directory, image_size, confidence, TEMP_PATH))
+    thread.start()
+    thread.join()
+    client.sendSocketMessage("Finished simple detect script")
+
+    shutil.rmtree(TEMP_PATH)
+```
+Before the images are going through the detection ai they are first splitted into smaller images. This is done using the `split_images` function. This function splits the images and puts them in a temporary folder. After the images are splitted the detection script is executed. The detection script gets executed on a different thread: `thread = threading.Thread(target=detect, args=(
+        client, weights_directory, image_size, confidence, TEMP_PATH))`. By doing this the websocket server can still do other actions like sending messages back to the client.
+
 ### YOLO V5 detection
 The YOLO V5 detection is done with this script:
 ```python
