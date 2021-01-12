@@ -4,6 +4,8 @@ In the Flower project we use **Docker compose version 3.7**
 
 [[_TOC_]]
 
+The docker-compose file can be found [here](https://git.fhict.nl/I382949/flowerpower/-/blob/master/docker-compose.yml).
+
 ## Services
 
 The docker compose file contains in total 3 services. These are:
