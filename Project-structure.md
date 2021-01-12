@@ -7,3 +7,5 @@ On this wiki page you can read how the project structure of the Flower Power pro
 ## C1 model
 
 ## C2 model
+
+## ERD
