@@ -13,7 +13,10 @@ In the Flower Power project, Jenkins is used to automate the building for the dr
   * [Give Jenkins permissions](#give-jenkins-permissions)
 * [Jenkins configuration](#jenkins-configuration)
   * [Credentials](#credentials)
-
+  * [Configuration](#configuration)
+  * [Job set-up](#job-set-up)
+* [Gitlab configuration](#gitlab-configuration)
+* [Discord config](#discord-config)
   
 
 ![image](uploads/c9e03985674357961183228024646fcc/image.png)
