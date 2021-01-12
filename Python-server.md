@@ -162,5 +162,41 @@ Inside the [api.py](https://git.fhict.nl/I382949/flowerpower/-/blob/master/field
 * ``start_drone_script``: Start drone_script
 * ``safe_stop_drone_script``: Emergency(/safe) drone_script
 * ``stop_drone_script``: Stop drone_script
-* ``send_drone_message``: Send data to drone_script
+* ``send_drone_message``: Send data/call commmands to drone_script
+
+When the drone_script thread is called, it is called by the web-socket server class which will send it self as the client parameter for the drone-script class. This way the drone-script is allowed to send web-socket messages directly which can include info, error or other important data.
+
+#### Start drone script
+
+The start drone_script function will start the thread which controls the drone. The function contains 4 important parameters:  
+* client              - The web-socket client which enables the send message function
+* connection_string   - The connection string to connect to the drone-app
+* ftp                 - Boolean if FTP is used yes or no
+* fly_height          - Fly height integer
+
+#### safe stop drone script
+
+The safe stop function will try to safely stop the drone. Inside the drone-script this will call the following methods:
+
+```python
+if(self.vehicle == None):
+    self.stop()
+    return
+self.MAV_pauze()
+self.MAV_clear_mission()
+self.MAV_return_to_launch()
+time.sleep(4)
+self.MAV_land()
+self.stop()
+```
+
+This will try to first return the drone to the safe home position before landing and stopping the drone-script thread.
+
+#### stop drone script
+
+The stop function will instantly stop the drone-script thread in a unsafe matter, this function should not be used without care but more as a last resort.
+
+#### send drone message
+
+The send message function allows to communicate with the drone using basic important functions. The functions are listed in the table below:
 
