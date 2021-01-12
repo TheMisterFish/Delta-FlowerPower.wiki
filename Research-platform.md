@@ -18,12 +18,16 @@ To build it you change step 4 with this command: `npm run build`
 
 ## Landing
 On opening the research platform you will see the landing screen. This is the login screen.
+
 ![flowerpower_login](uploads/5f07306a048fe15f4fa5abb567e78c73/flowerpower_login.png)
+
 You can login with one of the two initial accounts. These accounts can be found at the MongoDB page.
 
 #Navigation menu
 The following items can be found in the navigation menu:
+
 ![sidebar](uploads/3c7f3db4a22e0722911f0051d783a084/sidebar.png)
+
  - The dashboard is the main page
  - The research section is where researches can be created, edited or viewed
  - The areas section is where areas can be created edited viewed or deleted
