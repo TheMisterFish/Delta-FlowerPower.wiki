@@ -11,7 +11,7 @@ In the screenshot above you can see the post call for creating an ai model. By u
 
 The next step is to upload weights for the ai model. Each ai model uses different weights.
 
-After the weights are uploaded there is one step remaining. This is implementing the ai model in the field application. To do this you need to add the python code for the desired ai model to the [python server](Pyton server). 
+After the weights are uploaded there is one step remaining. This is implementing the ai model in the field application. To do this you need to add the python code for the desired ai model to the [python server](Python server). 
 
 Explain how the model also needs to be added to the field application
 
