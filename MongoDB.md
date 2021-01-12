@@ -40,9 +40,8 @@ EOF
 ```
 With this seed two initial users are created. These users are:
 
-```markdown
+
 | Email| Password |
 |------|---------|
 | researcher@flowerpower.com | Admin1234 |
 | admin@flowerpower.com | Admin1234 |
-```
