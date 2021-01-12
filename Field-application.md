@@ -53,5 +53,7 @@ The flight settings determine the height that the drone will fly at. The camera 
 ### SD card research
 
 ### Saving the results
+After detecting the images the results are saved locally on the computer. You can then choose to upload the results to the server. Doing so creates a new session in the selected research. On the research platform a new session will be created in which the results can be found.
 
 ### Settings
+In the field application there is a settings page. To open it you press on the cogwheel in the bottom right of the dashboard. On the settings page you can download the researches, aimodels and weights. There is also the possibility to logout and login with another user.
