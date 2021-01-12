@@ -201,3 +201,10 @@ The stop function will instantly stop the drone-script thread in a unsafe matter
 
 The send message function allows to communicate with the drone using basic important functions. The functions are listed in the table below:
 
+| Function | header |
+| ------ | ------ |
+| vehicle_connect | cell |
+| downloadFile | cell |
+| downloadFile | cell |
+| downloadFile | cell |
+| downloadFile | cell |
