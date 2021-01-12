@@ -111,3 +111,5 @@ The open file function downloads a file from the sd card to the app. After the d
 The reason we "pre-chop" the byte array is related to performance. By "pre-chopping" the app will have less difficulty processing the ``Read file`` function and performs faster and better.
 
 ##### Read file
+
+# Folder structure
