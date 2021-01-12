@@ -4,7 +4,7 @@ Since the communication between the drone-app FTP manager and the python drone-s
 
 ## The basics
 
-The basic story goes as follow: 
+The basic story goes as follows: 
 
 The droneapp has a UDP receiver which receives packets and a UDP sender which can send packets. This is the same for the drone app. On both platforms the sending and receiving is asynchronous. This means that when packets are requested in the python part, we won't wait till a packet is received.
 
@@ -135,7 +135,7 @@ The readFile function is a bit easier since we already converted the file we wan
             data[4] = (byte) bytes_to_add_size;
 ```
 
-After some basic check to see if there is a file loaded and the offset of which packet of the file you want to get is not non-existent the packet you requested is sent. This is done as follow:
+After some basic check to see if there is a file loaded and the offset of which packet of the file you want to get is not non-existent the packet you requested is sent. This is done as follows:
 
 ```java
 for (int i = 0; i < bytes_to_add_size; i++) {
@@ -170,7 +170,7 @@ The readFileToBytes function is used in the ``openFile`` function. It's only pur
 
 ### FTP Receiver
 
-The FTP receiver is a function who listens to FTP based messages. The full function looks as follow:
+The FTP receiver is a function who listens to FTP based messages. The full function looks as follows:
 
 ```python
     def ftp_decoder(self, msg):
@@ -242,7 +242,7 @@ It converts the received file-list string to an array with the file names.
 
 To open a file, the ``MAV_open_file(file_id)`` function is called. After the function is called it will wait for the current file size to differ from 0. If it does not do this after a certain time, it will call the function again in the hope the Java part will send the file size back.
 
-This is done as follow:
+This is done as follows:
 ```python
 self.size = 0
 
@@ -272,7 +272,7 @@ while size == 0:
 
 Before a file can be download, a file has to be opened using the ``Opening file`` function. If a file is open and the download function is called. This function calculates the total amount of packages should be requested and then, using a while loop, each packet is requested. Before a request is sent, it will check the ``download_counter`` which is upped by the ``FTP Receiver`` function. If the ``download_counter`` is 500 packets behind the last requested packet, the download function will wait till the ``download_counter`` is only 100 or less packets behind before continuing.
 
-This is done as follow:
+This is done as follows:
 ```python
 self.getting_download = True
 packets = int(size) / (251-12)
@@ -295,7 +295,7 @@ self.redownload()
 
 As you can see, after the while loop finished, the redownload function is called. This function will check each packet for data, if a packet has ``None`` instead of a byte-array as data, it will append the index of the missing packet to a list. This list will be used to redownload each packet.
 
-This is done as follow:
+This is done as follows:
 ```python
 ad_list = []
 for i in range(len(self.downloaded_array)):
@@ -313,7 +313,7 @@ This function will repeat until each packet is filled with byte-array data.
 
 ### Saving file
 
-Saving the file is done in a easy way: Each packet is added to one big byte-array and converted to an ``.JPG`` using the Python Pillow library. This is done as follow:
+Saving the file is done in a easy way: Each packet is added to one big byte-array and converted to an ``.JPG`` using the Python Pillow library. This is done as follows:
 
 ```python
 full_array =[]
