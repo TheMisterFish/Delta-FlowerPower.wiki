@@ -179,7 +179,8 @@ The start drone_script function will start the thread which controls the drone. 
 
 #### safe stop drone script
 
-> Called by "DRONE_INIT" Message
+> Called by "DRONE_EMERGENCY_STOP" Message
+
 The safe stop function will try to safely stop the drone. Inside the drone-script this will call the following methods:
 
 ```python
@@ -198,9 +199,13 @@ This will try to first return the drone to the safe home position before landing
 
 #### stop drone script
 
+> Called by "DRONE_STOP" Message
+
 The stop function will instantly stop the drone-script thread in a unsafe matter, this function should not be used without care but more as a last resort.
 
 #### send drone message
+
+> Called by "DRONE_MESSAGE" Message
 
 The send message function allows to communicate with the drone using basic important functions. The functions are listed in the table below:
 
