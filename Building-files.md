@@ -51,3 +51,12 @@ Building the field application is a bit easier then the previous build steps. Th
 
 ## Copy files
 
+To enable downloading the files we need to copy the build files to the NestJS public folder. This is done in the ``copy`` build-step. This step will try/catch 4 different steps. In the table down below you'll read which steps are tried:
+
+
+| Step nr. | Step name | Description |
+| ------ | ------ | ------ |
+| 1 | Try to make builds folder | Creates the /builds folder in ``./nestjs/public/files/`` with a -p flag |
+| 2 | Try to zip unpacked folder | Tries to convert the field app unpacked folder to a zip file and move it to NestJS builds folder |
+| 3 | Try moving the setup.exe | Tries to copy the setup.exe of the field app to the NestJS builds folder |
+| 4 | Try moving APK file | Tries to copy the drone-app.apk from ``./droneapp/app/build/outputs/apk/release/`` to the NestJS builds folder |
