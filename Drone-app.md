@@ -112,4 +112,19 @@ The reason we "pre-chop" the byte array is related to performance. By "pre-chopp
 
 ##### Read file
 
+The read file function returns the packet of a file by offset. This means if you need to get the first packet, the offset will be 0. The last packet can be calculated with the following equation: ```int total_packets = Math.ceil(filesize / 239)```
+
+Inside Java the total packets have to be calculated to a float value first before math ceiling it and turning it in to an integer. This looks as following:
+
+```java
+float total_packets_float = (float) total_file_size/payload_data_size;
+int total_packets = (int) Math.ceil(total_packets_float);
+```
+
 # Folder structure
+
+The folder structure of the Java inside android studio part looks as following:
+![image](uploads/34399d857ed1d19c1236f87ecc32f027/image.png)
+
+The folder structure of the front-end part inside android studio of the drone app looks as following:
+![image](uploads/dc325ea8c37b06e1c2ad6acdb7c6e18e/image.png)
