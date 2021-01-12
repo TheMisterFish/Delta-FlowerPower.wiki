@@ -25,7 +25,7 @@ Welcome to the Git wiki from the Flower Power project. In this git repository is
 ## Deployment and CI/CD
 
 * [Jenkins setup](Jenkins setup)
-* [Docker](Docker)
+* [Docker-compose](Docker-compose)
 
 # Todo and future wishes
 
