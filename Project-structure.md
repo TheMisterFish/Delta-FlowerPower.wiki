@@ -4,7 +4,7 @@ On this wiki page you can read what the project structure of the Flower Power pr
 
 ## Project structure
 
-![image](uploads/03b4a904b204b08abe7a9fff1981967f/image.png)
+![Untitled-1-02](uploads/23df09500121d00bc279f7a6f11defd7/Untitled-1-02.jpg)
 
 ## C1 model
 
