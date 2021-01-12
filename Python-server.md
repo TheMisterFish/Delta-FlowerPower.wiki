@@ -2,7 +2,7 @@ On this wiki page you can read what the python server is and how it fits into th
 
 [[_TOC_]]
 
-# Requirements and installation
+## Requirements and installation
 
 The requirements of the python server can be found in [``field_application/public/backend/requirements.txt``](https://git.fhict.nl/I382949/flowerpower/-/blob/master/field_application/public/backend/requirements.txt)
 
