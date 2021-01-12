@@ -2,22 +2,6 @@ On this wiki page you can read what the python server is and how it fits into th
 
 [[_TOC_]]
 
-## Requirements
- - Python 3.8.7
- - Npm 6.13.4 (or higher)
-
-## Getting started
-### Development
-The python server is part of the field application! To start it you follow these steps:
-1. Clone or download the repository.
-2. Open the command line in `field_application`.
-3. Run `npm i`
-4. Run `python3 -m pip install -R ./public/backend/requirements.txt`
-5. Run `npm run electron:serve`.
-
-### Production
-To build it you change step 5 with this command: `npm run flowerpower:build`
-
 ## Field application
 The python server is part of the field application. In the background.js from the field application the python server is created:
 
