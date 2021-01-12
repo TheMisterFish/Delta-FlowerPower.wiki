@@ -29,6 +29,7 @@ The FTP functions inside of the Java part can be found in the [FTPManager.java](
 * fetchFiles
 * openFile
 * readFile
+* readFileToBytes
 
 ### Constructor
 
@@ -80,8 +81,37 @@ The openFile function downloads a file from the drone sd card to the drone app. 
 int file_id = new Short(msg_ftp_item.payload[12]).intValue();
 ```
 
-When downloading the file was successful, the file is read into a temporary variable as a big byte-array containing all byte data of the file.
+When downloading the file was successful, the file is read into a temporary variable as a big byte-array containing all byte data of the file. The byte-array is calculated using the ``readFileToBytes`` function.
 
-After this the total packets variable is calculated by dividing the byte-array length by 239 (the amount of bytes we can send as data). 
+After this the total packets variable is calculated by dividing the byte-array length by 239 (the amount of bytes we can send as data). In a forloop a byte-array is filled with smaller byte-array with a maximum length of 239. 
+
+Here you can see the basic math flow used in this function:
+```java
+File = new File(some_image.jpg);
+FileInBytes = readFileToBytes(File);
+
+int payload_data_size = (251-12);
+int total_file_size = (int) FileInBytes .length();
+float total_packets_float = (float) total_file_size/payload_data_size; // we convert it first to a float to make math.ceil effective.
+int total_packets = (int) Math.ceil(total_packets_float);
+int bytes_to_add_size = 0;
+int current_byte = 0;
+
+currentFileInPacket = new byte[total_packets][];
+
+for (int i = 0; i < total_packets; i++) {
+    current_byte = payload_data_size * i; // 5.802.442 (+13 = 5.802.455)
+    bytes_to_add_size = payload_data_size; //239
+    if (current_byte + payload_data_size > FileInBytes .length) {
+        bytes_to_add_size = FileInBytes .length - current_byte;
+    }
+    currentFileInPacket[i] = new byte[bytes_to_add_size];
+
+    for (int j = 0; j < bytes_to_add_size; j++) {
+        currentFileInPacket[i][j] = fetchedFile[current_byte + j];
+    }
+}
+```
+
 
 ## Python part
