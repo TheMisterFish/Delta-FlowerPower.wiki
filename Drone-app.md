@@ -4,18 +4,7 @@ The drone app acts as a bridge between the field application and the drone. The 
 
 The drone app is made using Java in android studio. It uses the DJI Android mobile sd version 4.13 combined with the Mavlink version one.
 
-* [Requirements](#requirements)
-* [Building from source](#building-from-source)
-* [How the app works](#how-the-app-works)
-* [Mavlink](#mavlink)
-* [Custom added](#custom-added)
-  * [CommandsManager](#commandsmanager)
-  * [MissionManager](#missionmanager)
-  * [FTPManager](#ftpmanager)
-    * [Fetch files](#fetch-files)
-    * [Open file](#open-file)
-    * [Read file](#read-file)
-* [Folder structure](#folder-structure)
+[[_TOC_]]
 
 # Requirements
 
