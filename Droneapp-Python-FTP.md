@@ -1,5 +1,7 @@
 Since the communication between the drone-app FTP manager and the python drone-script is a bit complicated, this page is dedicated to explain how this works.
 
+[[_TOC_]]
+
 ## The basics
 
 The basic story goes as follow: 
@@ -165,3 +167,13 @@ The readFileToBytes function is used in the ``openFile`` function. It's only pur
 ```
 
 ## Python part
+
+### FTP Receiver
+
+### Get files
+
+### Opening file
+
+### Downloading file
+
+### Saving file
