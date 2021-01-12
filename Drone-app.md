@@ -30,6 +30,7 @@ To get the app up and running you'll need the following android studio requireme
     ```
     
 5. Run **Build->Make Project**
+
 # How the app works
 
 As stated above, the app acts as a bridge between the field application and the drone. This is done by using the Mavlink protocol. The application has a UDP receiver and sender which listens to mavlink messages. The messages are ported to the MAVLinkReceiver class which will send the message to the correct function by using a switch case.
