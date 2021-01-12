@@ -53,8 +53,8 @@ The flight settings determine the height that the drone will fly at. The camera 
 After setting all the different options a check settings view is showed. Here you can control all the settings one last time and calculate the waypoints the drone will fly. This looks as following:
 
 <p float="left">
-  <img src="/uploads/9485210901fb96a37fd59a0c14dba8de/image.png" width="200" />
-  <img src="/uploads/9485210901fb96a37fd59a0c14dba8de/image.png" width="200" /> 
+  <img src="./uploads/9485210901fb96a37fd59a0c14dba8de/image.png" width="200" />
+  <img src="https://git.fhict.nl/I382949/flowerpower/-/wikis/uploads/9485210901fb96a37fd59a0c14dba8de/image.png" width="200" /> 
 </p>
 
 
