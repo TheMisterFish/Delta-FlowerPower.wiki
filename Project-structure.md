@@ -3,9 +3,7 @@ On this wiki page you can read what the project structure of the Flower Power pr
 [[_TOC_]]
 
 ## Project structure
-
-![Untitled-1-02](uploads/23df09500121d00bc279f7a6f11defd7/Untitled-1-02.jpg)
-
+![FlowerPower-Architectuur-02](uploads/ad352b825e6617d276dc6c119d5911e9/FlowerPower-Architectuur-02.png)
 ## C1 model
 
 ## C2 model
