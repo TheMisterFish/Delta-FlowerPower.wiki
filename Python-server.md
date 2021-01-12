@@ -88,4 +88,32 @@ def onMessage(self, payload, isBinary):
             thread = threading.Thread(
                 target=send_drone_message, args=[self, msg, data]).start()
 ```
-As you can see the onMessage function is a big if statement which relies on `message[0]`. `message[0]` contains the action that the python server needs to execute. In the first if statement you can see that it checks if the action is `DETECT_IMAGES`. 
+As you can see the onMessage function is a big if statement which relies on `message[0]`. `message[0]` contains the action that the python server needs to execute. In the first if statement you can see that it checks if the action is `DETECT_IMAGES`.
+
+### YOLO V5 detection
+The YOLO V5 detection is done with this script:
+```python
+def detect(client, weights, img_size, confidence, source):
+    model = torch.hub.load('ultralytics/yolov5', 'custom', path_or_model=weights)
+
+    for file in os.listdir(source):
+        image = cv2.imread(os.path.join(source, file))[:, :, ::-1]
+
+        results = model(image, size=img_size)
+
+        bounding_boxes = []
+
+        file_name = os.path.basename(file).split("#")[0]
+        file_position_x = int(file.split("#")[1].split("_")[0])
+        file_position_y = int(file.split("#")[1].split("_")[1])
+        offset_x = file_position_x * img_size
+        offset_y = file_position_y * img_size
+
+        for result in results.xyxy[0]:
+            bounding_box = calcBox(result[0].numpy(), result[1].numpy(), result[2].numpy(), result[3].numpy(), img_size, img_size, offset_x, offset_y)
+            bounding_boxes.append(bounding_box)
+        
+        if len(bounding_boxes) > 0:
+            client.sendSocketMessage("BOUNDING_BOXES", {"image": file_name, "boundingBoxes": bounding_boxes})
+    client.sendSocketMessage("DETECTION_FINISHED")
+```
