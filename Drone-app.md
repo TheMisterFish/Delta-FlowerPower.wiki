@@ -104,6 +104,11 @@ The string has the following format:
 | ------ | ------ | ------ | ------ | ------ | 
 | F | TestFile3.xml | \t | 223 | \0 |
 
+The fetch file command for Mavlink looks as following:
+| Header byte 0 | Header byte 1 | Header byte 2 | Header byte 3 | Header byte 4 | Header byte 5 | Header byte 6 | Header byte 7 | Header byte 8 - 11 | Header byte 12 |
+| ------ | ------ | ------ | ------ | ------ |  ------ |  ------ |  ------ |  ------ | ------ |
+| 0 | 0 | 0 | 3 (get files command) | 0 | 0 | 0 | 0 | offset (big integer) | 0 |
+
 ##### Open file
 
 The open file function downloads a file from the sd card to the app. After the download was complete the file will be read as a byte array. This byte array will be chopped in to smaller arrays of a maximum of 239 bytes. 
@@ -113,7 +118,7 @@ The reason we "pre-chop" the byte array is related to performance. By "pre-chopp
 The download command for Mavlink looks as following:
 | Header byte 0 | Header byte 1 | Header byte 2 | Header byte 3 | Header byte 4 | Header byte 5 | Header byte 6 | Header byte 7 | Header byte 8 - 11 | Header byte 12 |
 | ------ | ------ | ------ | ------ | ------ |  ------ |  ------ |  ------ |  ------ | ------ |
-| 0 | 0 | 0 | 5 (download command) | 0 | 0 | 0 | 0 | offset (big integer) | 0 |
+| 0 | 0 | 0 | 4 (download command) | 0 | 0 | 0 | 0 | offset (big integer) | 0 |
 
 ##### Read file
 
@@ -125,6 +130,11 @@ Inside Java the total packets have to be calculated to a float value first befor
 float total_packets_float = (float) total_file_size/payload_data_size;
 int total_packets = (int) Math.ceil(total_packets_float);
 ```
+
+The read file command for Mavlink looks as following:
+| Header byte 0 | Header byte 1 | Header byte 2 | Header byte 3 | Header byte 4 | Header byte 5 | Header byte 6 | Header byte 7 | Header byte 8 - 11 | Header byte 12 |
+| ------ | ------ | ------ | ------ | ------ |  ------ |  ------ |  ------ |  ------ | ------ |
+| 0 | 0 | 0 | 5 (get files command) | 0 | 0 | 0 | 0 | offset (big integer) | 0 |
 
 # Folder structure
 
