@@ -270,7 +270,7 @@ while size == 0:
 
 ### Downloading file
 
-Before a file can be download, a file has to be opened using the ``Opening file`` function. If a file is open and the download function is called. This function calculates the total amount of packages should be requested and then, using a while loop, each packet is requested. Before a request is sent, it will check the ``download_counter`` which is upped by the ``FTP Receiver`` function. If the ``download_counter`` is 500 packets behind the last requested packet, the download function will wait till the ``download_counter`` is only 100 or less packets behind before continuing.
+Before a file can be download, a file has to be opened using the ``Opening file`` function. If a file is open, refer to the ``open file`` function, and the download function is called. This function calculates the total amount of packages should be requested and then, using a while loop, each packet is requested. Before a request is sent, it will check the ``download_counter`` which is upped by the ``FTP Receiver`` function. If the ``download_counter`` is 500 packets behind the last requested packet, the download function will wait till the ``download_counter`` is only 100 or less packets behind before continuing.
 
 This is done as follows:
 ```python
