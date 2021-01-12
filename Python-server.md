@@ -8,13 +8,13 @@ The requirements of the python server can be found in [``field_application/publi
 
 To install the requirements run the following command using python 3.8.7:
 
-> python -m pip install -R /field_application/public/backend/requirements.txt
+> ```python -m pip install -R /field_application/public/backend/requirements.txt```
 
 ### Build to .exe
 
 To build the python api.py to a executable which electron can access, run the following command in the root of the field application folder:
 
-```npm run electron:winbuild```
+> ```npm run electron:winbuild```
 
 
 ## Field application
