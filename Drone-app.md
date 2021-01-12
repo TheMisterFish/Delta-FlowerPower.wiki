@@ -110,6 +110,11 @@ The open file function downloads a file from the sd card to the app. After the d
 
 The reason we "pre-chop" the byte array is related to performance. By "pre-chopping" the app will have less difficulty processing the ``Read file`` function and performs faster and better.
 
+The download command for Mavlink looks as following:
+| Header byte 0 | Header byte 1 | Header byte 2 | Header byte 3 | Header byte 4 | Header byte 5 | Header byte 6 | Header byte 7 | Header byte 8 - 11 | Header byte 12 |
+| ------ | ------ | ------ | ------ | ------ |  ------ |  ------ |  ------ |  ------ | ------ | ------ | 
+| 0 | 0 | 0 | 5 (download command) | 0 | 0 | offset (big integer) | 0 |
+
 ##### Read file
 
 The read file function returns the packet of a file by offset. This means if you need to get the first packet, the offset will be 0. The last packet can be calculated with the following equation: ```int total_packets = Math.ceil(filesize / 239)```
