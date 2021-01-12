@@ -44,3 +44,32 @@ if __name__ == '__main__':
     reactor.listenTCP(9000, factory)
     reactor.run()
 ``` 
+
+First the websocket server starts at ws://127.0.0.1:9000. Then the server protocol is registered. In this server protocol the`onConnect`, `onOpen`, `sendSocketMessage`,`onMessage` and `onClose` methods are defined. The `onMessage` function can be seen below:
+
+```python
+def onMessage(self, payload, isBinary):
+        self.sendSocketMessage("RECEIVED PAYLOAD!")
+        message = json.loads(payload)
+        if message[0] == "DETECT_IMAGES":
+            thread = threading.Thread(
+                target=simple_detect_action, args=(self, message[1], message[2], float(message[3]), int(float(message[4])))).start()
+        if message[0] == "DRONE_INIT":
+            connection_string = message[1]
+            ftp = message[2]
+            fly_height = message[3]
+            thread = threading.Thread(
+                target=start_drone_script, args=[self, connection_string, ftp, fly_height]).start()
+        if message[0] == "DRONE_EMERGENCY_STOP":
+            thread = threading.Thread(
+                target=safe_stop_drone_script, args=[self]).start()
+        if message[0] == "DRONE_STOP":
+            thread = threading.Thread(
+                target=safe_stop_drone_script, args=[self]).start()
+        if message[0] == "DRONE_MESSAGE":
+            msg = message[1]
+            data = message[2]
+            thread = threading.Thread(
+                target=send_drone_message, args=[self, msg, data]).start()
+```
+As you can see the onMessage function is a big if statement which relies on `message[0]`. `message[0]` contains the action that the python server needs to execute. In the first if statement you can see that it checks if the action is `DETECT_IMAGES`. 
