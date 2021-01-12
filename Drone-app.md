@@ -4,6 +4,19 @@ The drone app acts as a bridge between the field application and the drone. The 
 
 The drone app is made using Java in android studio. It uses the DJI Android mobile sd version 4.13 combined with the Mavlink version one.
 
+* [Requirements](#requirements)
+* [Building from source](#building-from-source)
+* [How the app works](#how-the-app-works)
+* [Mavlink](#mavlink)
+* [Custom added](#custom-added)
+  * [CommandsManager](#commandsmanager)
+  * [MissionManager](#missionmanager)
+  * [FTPManager](#ftpmanager)
+    * [Fetch files](#fetch-files)
+    * [Open file](#open-file)
+    * [Read file](#read-file)
+* [Folder structure](#folder-structure)
+
 # Requirements
 
 To get the app up and running you'll need the following android studio requirements:
@@ -51,6 +64,7 @@ For more information about the Mavlink protocol you can check out the following 
 | [Mavlink home](https://mavlink.io/en/) | Introduction to mavlink |
 | [Common messages](https://mavlink.io/en/messages/common.html) | The common used mavlink messages |
 | [Micro services](https://mavlink.io/en/services/) | For usage of camera, ftp, and much more |
+
 # Custom added
 
 Though the app is forked from the Rosetta drone, a lot of custom functions and code had to be made to make sure the basic drone functions could be utilized. To make the code more readable it was devided in to different classes. The custom classes are:
