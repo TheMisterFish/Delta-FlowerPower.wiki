@@ -71,7 +71,13 @@ This function gets the first byte of the short values 8 till 11. Then this small
 
 ### fetchFiles
 
-The fetchFiles function returns all files found on the sd card of the drone. More about this function can be read [here]().
+The fetchFiles function returns all files found on the sd card of the drone. More about this function can be read [here](https://git.fhict.nl/I382949/flowerpower/-/wikis/Drone-app#fetch-files).
 
+### openFile
+
+The openFile function downloads a file from the drone sd card to the drone app. The ``file_id`` is found in the header data in the 12th byte value. In the ``manage_ftp`` function this value is converted from byte value to int value with the following line of code:
+```java
+int file_id = new Short(msg_ftp_item.payload[12]).intValue();
+```
 
 ## Python part
