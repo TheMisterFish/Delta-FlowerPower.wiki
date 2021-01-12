@@ -46,6 +46,8 @@ Once the research is created it can be used in the field application.
 ## Area page
 The UI for creating an area looks like this:
 
+![create_area](uploads/8aaa8f6881af0156fff9e9a546abe9d1/create_area.png)
+
 As you can see to create an area a google maps map is used to define the area boundaries. The slider under the map determines the rotation of the selected area. Just like a research an area also needs a name and a description.
 
 ## Model page
