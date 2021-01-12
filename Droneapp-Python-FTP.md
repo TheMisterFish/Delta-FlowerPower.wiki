@@ -113,5 +113,55 @@ for (int i = 0; i < total_packets; i++) {
 }
 ```
 
+### readFile
+
+The readFile function is a bit easier since we already converted the file we want to download into packets. First the header of the return data is set by doing the following:
+
+```java
+            int bytes_to_add_size = currentFileInPacket[offset].length;
+            int bytes_with_header_size = bytes_to_add_size + 12;
+
+            byte[] data = new byte[bytes_with_header_size];
+
+//          Set offset from original payload
+            for (int i = 8; i <= 12; i++) {
+                short x = new Short(payload[i]);
+                data[i] = (byte) (x & 0xff);
+            }
+//          Set session
+            data[2] = (byte) session_id;
+            data[4] = (byte) bytes_to_add_size;
+```
+
+After some basic check to see if there is a file loaded and the offset of which packet of the file you want to get is not non-existent the packet you requested is send. This is done as follow:
+
+```java
+for (int i = 0; i < bytes_to_add_size; i++) {
+    int added = i + 12;
+    data[added] = currentFileInPacket[offset][i];
+}
+mModel.send_command_ftp_bytes_ack(MAVLINK_MSG_ID_FILE_TRANSFER_PROTOCOL, data);
+```
+
+### readFileToBytes
+
+The readFileToBytes function is used in the ``openFile`` function. It's only purpose is to convert a file to a byte array and is done in the following way:
+
+```java
+    private byte[] readFileToBytes(File file) throws IOException {
+        byte[] bytes = new byte[(int) file.length()];
+        FileInputStream fis = null;
+        try {
+            fis = new FileInputStream(file);
+            //read file into bytes[]
+            fis.read(bytes);
+        } finally {
+            if (fis != null) {
+                fis.close();
+            }
+        }
+        return bytes;
+    }
+```
 
 ## Python part
