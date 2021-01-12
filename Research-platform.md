@@ -40,3 +40,5 @@ On this page new researches can be added. To add a research the following fields
 - Name
 - Description
 - Area
+
+Once the research is created it can be used in the field application.
