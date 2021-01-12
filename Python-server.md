@@ -117,3 +117,6 @@ def detect(client, weights, img_size, confidence, source):
             client.sendSocketMessage("BOUNDING_BOXES", {"image": file_name, "boundingBoxes": bounding_boxes})
     client.sendSocketMessage("DETECTION_FINISHED")
 ```
+As you can see in the first line `def detect(client, weights, img_size, confidence, source):` one of the parameters is client. This client is the websocket client which requested the action. The python server can send messages back to the client using the `sendSocketMessage` function. The first parameter is the action of the message. An example of a websocket message can be seen below:\
+`client.sendSocketMessage("BOUNDING_BOXES", {"image": file_name, "boundingBoxes": bounding_boxes})`\
+Here the bounding boxes are send back to the client.\
