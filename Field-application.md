@@ -51,6 +51,7 @@ As you can see in the screenshot above there are three types of settings:
 The flight settings determine the height that the drone will fly at. The camera settings determine the images that the drone will take. The other settings include the possibility to make use of FTP. Choosing this option the drone will send the images which it took to your computer using FTP. Leave this blank and the images will be saved on the SD card. Which you can insert into your computer after the drone is finished.
 
 ### SD card research
+The SD card research is used when the images are already taken. In this flow you start with selecting the folder where the images are in. They then get copied into the field application. After selecting the research you configure the detection settings. After this the detection process starts.
 
 ### Saving the results
 After detecting the images the results are saved locally on the computer. You can then choose to upload the results to the server. Doing so creates a new session in the selected research. On the research platform a new session will be created in which the results can be found.
