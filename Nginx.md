@@ -77,4 +77,4 @@ http {
 ```
 In the configuration of nginx the rest api and the research platform are exposed. MongoDB is not being exposed since all the communication goes through nestjs.
 
-The `client_max_body_size 500M;` defines how big the file upload can be. This affects the upload of the weights and the upload of the results from the field application.
+The `client_max_body_size 500M;` defines how big the file upload can be. This affects the upload size of the weights and the upload size of the images of the results from the field application.
