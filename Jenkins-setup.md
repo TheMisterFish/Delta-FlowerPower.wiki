@@ -4,20 +4,7 @@ On this wiki page you will read about Jenkins and how to configure it and set it
 
 In the Flower Power project, Jenkins is used to automate the building for the drone application (apk) and the python backend and field application front-end (python and electron). Furthermore Jenkins is used to test the nestjs application and deploy everything (on the master branch) using docker compose.
 
-* [Files](#files)
-* [Jenkinsfile](#jenkinsfile)
-* [Installing Jenkins](#installing-jenkins)
-  * [Installing android-sdk (linux)](#installing-android-sdk-(linux))
-    * [Permissions](#permissions)
-  * [Run Jenkins container](#run-jenkins-container)
-  * [Give Jenkins permissions](#give-jenkins-permissions)
-* [Jenkins configuration](#jenkins-configuration)
-  * [Credentials](#credentials)
-  * [Configuration](#configuration)
-  * [Job set-up](#job-set-up)
-* [Gitlab configuration](#gitlab-configuration)
-* [Discord config](#discord-config)
-  
+[[_TOC_]]
 
 ![image](uploads/c9e03985674357961183228024646fcc/image.png)
 
