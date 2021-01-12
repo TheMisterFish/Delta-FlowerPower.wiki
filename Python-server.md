@@ -2,6 +2,9 @@ On this wiki page you can read what the python server is and how it fits into th
 
 [[_TOC_]]
 
+## Getting started
+The python server is part of the field application! To start it you simply start the field application with the command `npm run electron:serve`.
+
 ## Field application
 The python server is part of the field application. In the background.js from the field application the python server is created:
 
