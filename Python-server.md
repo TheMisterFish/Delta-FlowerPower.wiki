@@ -26,4 +26,10 @@ function createPythonProcess() {
 }
 ```
 
-If the app is in development mode it is not packaged and can be spawned. If the app is in production mode it the python server can only be started by using execFile. On
+If the app is in development mode it is not packaged and can be spawned. If the app is in production mode it the python server can only be started by using execFile. In the pythonProcess.stdout.on the field application listens for logs from the python server. Those logs are then printed to the console of the field application.
+
+```javascript
+pythonProcess.stdout.on('data', function(data) {
+        console.log('PYTHON: stdout:', data.toString());
+    })
+```
