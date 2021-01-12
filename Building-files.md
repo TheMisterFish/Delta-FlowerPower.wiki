@@ -41,4 +41,13 @@ The python build container is removed in the ``post/always`` build step of the J
 
 ## Field application setup
 
+Building the field application is a bit easier then the previous build steps. The reason for this is that Electron is a cross-platform framework which allows to build windows packages on a linux machine. Since it's a bit easier, there also less steps. In total there are 3 important steps which you can see in the table below:
+
+| Step nr. | Step name | Description |
+| ------ | ------ | ------ |
+| 1 | write .env file | write's the .env file which contains the production variables |
+| 2 | npm install --force | install required node modules |
+| 3 | npm run electron:winbuild | build the field application as a unpacked folder and a setup.exe |
+
 ## Copy files
+
