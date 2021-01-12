@@ -1,6 +1,6 @@
 # Flower Power
 
-Welcome to the Git wiki from the Flower Power project. In this git repository is the source code from the project. There are also references to research documents which are on Google Drive. You can read those documents with the provided link. Using the table of contents below you can navigate to the different sections of the wiki.
+The Flower Power project is a project which focuses on counting flowers in the wild. On this page you'll read more about this project with references to research document which are stored on Google Drive.
 
 [[_TOC_]]
 
