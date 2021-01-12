@@ -26,6 +26,7 @@ Welcome to the Git wiki from the Flower Power project. In this git repository is
 
 * [Jenkins setup](Jenkins setup)
 * [Docker-compose](Docker-compose)
+* [Deployment](Deployment)
 
 # Todo and future wishes
 
@@ -47,3 +48,4 @@ In this section you'll read about what has to be done before the project can be 
 **Drone app**
 - [ ] Change SDK version from 4.13 to 4.14
 - [ ] Replace mini map in drone app with google mini map
+- [ ] Add more FTP features: ``TerminateSession``,``ResetSessions``,``CreateFile``, ``WriteFile``,``RemoveFile``,etc.
