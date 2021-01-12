@@ -1,0 +1,1 @@
+On this page you'll read about how the different waypoints are calculated in the field application.
