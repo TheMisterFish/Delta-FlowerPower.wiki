@@ -12,6 +12,8 @@ On this page you'll read how these build-steps are configured and used.
 
 [[_TOC_]]
 
+> The Jenkinsfile which contains the build steps can be found [here](https://git.fhict.nl/I382949/flowerpower/-/blob/master/Jenkinsfile).
+
 ## Droneapp apk
 
 Building the droneapp apk consists of 4 important steps defined in the table below:
