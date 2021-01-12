@@ -1,10 +1,8 @@
 The project makes use of docker-compose to easily startup and deploy the project. On this page you'll read about the configuration of docker-compose in the Flower Power project.
 
-In the Flower project we use **Docker compose version 3.7**
+In the Flower project we use **Docker compose version 3.7** and the docker-compose file can be found [here](https://git.fhict.nl/I382949/flowerpower/-/blob/master/docker-compose.yml).
 
 [[_TOC_]]
-
-The docker-compose file can be found [here](https://git.fhict.nl/I382949/flowerpower/-/blob/master/docker-compose.yml).
 
 ## Services
 
