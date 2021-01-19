@@ -47,7 +47,7 @@ In this section you'll read about what has to be done before the project can be 
 | Publish Droneapp | Make the Droneapp available as a downloadable file on Nestjs |
 | Link dronekit | Methods for flying the drone are made in the field app but need to be linked to the front-end |
 | Test/fix drone app waypoints | Currently there is no way of telling if the waypoints work using the fielapp |
-
+| Test & fix drone app logger | The logger in the active drone research page does not work yet |
 ## Future wishes
 
 **Field app**
