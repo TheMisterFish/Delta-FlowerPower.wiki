@@ -23,6 +23,7 @@ Welcome to the Git wiki from the Flower Power project. In this git repository is
 * [Droneapp-Python FTP](Droneapp-Python FTP)
 * [Building files](Building files)
 * [Python server](Python server)
+* [Training an AI](https://git.fhict.nl/I382949/flowerpower/-/tree/master/documentation/detection)
 
 ## Deployment and CI/CD
 
