@@ -59,3 +59,8 @@ In this section you'll read about what has to be done before the project can be 
 - [ ] Change SDK version from 4.13 to 4.14
 - [ ] Replace mini map in drone app with google mini map
 - [ ] Add more FTP features: ``TerminateSession``,``ResetSessions``,``CreateFile``, ``WriteFile``,``RemoveFile``, [etc.](https://mavlink.io/en/services/ftp.html#opcodes)
+
+# Developers
+
+* SueñoDe Kort
+* Vincent Venhuizen
