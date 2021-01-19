@@ -55,7 +55,7 @@ In this section you'll read about what has to be done before the project can be 
 - [ ] Add YoloV4 AI model in field application
 - [ ] Add YoloV3 AI model in field application
 - [ ] Add Faster RCNN AI model in field application
-
+- [ ] Add detectron2 AI model in field application
 **Drone app**
 - [ ] Change SDK version from 4.13 to 4.14
 - [ ] Replace mini map in drone app with google mini map
