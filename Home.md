@@ -60,6 +60,8 @@ In this section you'll read about what has to be done before the project can be 
 - [ ] Replace mini map in drone app with google mini map
 - [ ] Add more FTP features: ``TerminateSession``,``ResetSessions``,``CreateFile``, ``WriteFile``,``RemoveFile``, [etc.](https://mavlink.io/en/services/ftp.html#opcodes)
 
+> Note that Rosetta drone could also be used for this project if it has updated some features!
+
 # Developers
 
 * SueñoDe Kort
