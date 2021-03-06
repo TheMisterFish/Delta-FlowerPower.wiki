@@ -4,14 +4,14 @@ Welcome to the Git wiki from the Flower Power project. In this git repository is
 
 ## About Flower Power
 
-* [About Flower Power](About Flower Power)
-* [Project structure](Project structure)
+* [About Flower Power](About-Flower-Power)
+* [Project structure](Project-structure)
 
 ## Different parts of the project
 
-* [Field application](Field application)
-* [Research platform](Research platform)
-* [Drone app](Drone app)
+* [Field application](Field-application)
+* [Research platform](Research-platform)
+* [Drone app](Drone-app)
 * [NestJS](NestJS)
 * [MongoDB](MongoDB)
 * [Nginx](Nginx)
@@ -27,7 +27,7 @@ Welcome to the Git wiki from the Flower Power project. In this git repository is
 
 ## Deployment and CI/CD
 
-* [Jenkins setup](Jenkins setup)
+* [Jenkins setup](Jenkins-setup)
 * [Docker-compose](Docker-compose)
 * [Deployment](Deployment)
 
